@@ -1,0 +1,457 @@
+[0.011s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api
+[0.061s] -- The C compiler identification is GNU 11.4.0
+[0.107s] -- The CXX compiler identification is GNU 11.4.0
+[0.114s] -- Detecting C compiler ABI info
+[0.173s] -- Detecting C compiler ABI info - done
+[0.178s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.178s] -- Detecting C compile features
+[0.178s] -- Detecting C compile features - done
+[0.180s] -- Detecting CXX compiler ABI info
+[0.246s] -- Detecting CXX compiler ABI info - done
+[0.251s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.251s] -- Detecting CXX compile features
+[0.251s] -- Detecting CXX compile features - done
+[0.252s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.348s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.412s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.449s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.453s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.458s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.466s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.477s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.523s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.540s] -- Found rosidl_generator_dds_idl: 0.8.1 (/opt/ros/humble/share/rosidl_generator_dds_idl/cmake)
+[0.774s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.055s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.165s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.181s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.182s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.201s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.201s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.201s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.201s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.215s] -- Found PythonExtra: .so  
+[1.330s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.348s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.350s] -- Added test 'lint_cmake' to check CMake code style
+[1.351s] -- Added test 'xmllint' to check XML markup files
+[1.353s] -- Configuring done
+[1.393s] -- Generating done
+[1.403s] -- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api
+[1.413s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api
+[1.414s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api -- -j8 -l8
+[1.451s] [  1%] Generating C code for ROS interfaces
+[1.462s] [  2%] Generating Rust code for ROS interfaces
+[1.464s] [  3%] Generating C++ code for ROS interfaces
+[1.464s] [  4%] Generating DDS interfaces
+[1.473s] [  4%] Built target ament_cmake_python_copy_unitree_api
+[1.682s] running egg_info
+[1.682s] creating unitree_api.egg-info
+[1.682s] writing unitree_api.egg-info/PKG-INFO
+[1.682s] writing dependency_links to unitree_api.egg-info/dependency_links.txt
+[1.682s] writing top-level names to unitree_api.egg-info/top_level.txt
+[1.683s] writing manifest file 'unitree_api.egg-info/SOURCES.txt'
+[1.686s] reading manifest file 'unitree_api.egg-info/SOURCES.txt'
+[1.687s] writing manifest file 'unitree_api.egg-info/SOURCES.txt'
+[1.712s] [  4%] Built target ament_cmake_python_build_unitree_api_egg
+[1.742s] [  4%] Built target unitree_api__rs
+[1.787s] [  4%] Built target unitree_api__dds_connext_idl
+[1.963s] [  5%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_header__functions.c.o
+[1.966s] [  6%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request__functions.c.o
+[1.971s] [  7%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_lease__functions.c.o
+[1.979s] [  8%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_policy__functions.c.o
+[1.981s] [ 10%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/request_identity__functions.c.o
+[1.985s] [ 11%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/response__functions.c.o
+[1.992s] [ 12%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/response_header__functions.c.o
+[2.041s] [ 13%] Building C object CMakeFiles/unitree_api__rosidl_generator_c.dir/rosidl_generator_c/unitree_api/msg/detail/response_status__functions.c.o
+[2.101s] [ 14%] Linking C shared library libunitree_api__rosidl_generator_c.so
+[2.141s] [ 14%] Built target unitree_api__cpp
+[2.157s] [ 15%] Generating C++ type support dispatch for ROS interfaces
+[2.158s] [ 16%] Generating C++ type support for eProsima Fast-RTPS
+[2.164s] [ 17%] Generating C++ introspection for ROS interfaces
+[2.164s] [ 17%] Built target unitree_api__rosidl_generator_c
+[2.192s] [ 19%] Generating C type support for eProsima Fast-RTPS
+[2.192s] [ 20%] Generating C introspection for ROS interfaces
+[2.192s] [ 21%] Generating C type support dispatch for ROS interfaces
+[2.514s] [ 22%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request__type_support.cpp.o
+[2.539s] [ 23%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_header__type_support.cpp.o
+[2.597s] [ 24%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_identity__type_support.cpp.o
+[2.623s] [ 25%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request__type_support.cpp.o
+[2.674s] [ 26%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request__type_support_c.cpp.o
+[2.683s] [ 28%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request__type_support.cpp.o
+[2.757s] [ 29%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_header__type_support.cpp.o
+[2.824s] [ 30%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_identity__type_support.cpp.o
+[2.845s] [ 31%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_lease__type_support.cpp.o
+[2.856s] [ 32%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_lease__type_support.cpp.o
+[2.882s] [ 33%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_header__type_support_c.cpp.o
+[2.906s] [ 34%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request__type_support.cpp.o
+[2.911s] [ 35%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/request_policy__type_support.cpp.o
+[2.940s] [ 38%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/request_policy__type_support.cpp.o
+[2.940s] [ 38%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request__type_support.c.o
+[2.969s] [ 39%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_header__type_support.c.o
+[2.988s] [ 40%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/response__type_support.cpp.o
+[3.037s] [ 41%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_identity__type_support.c.o
+[3.049s] [ 42%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_identity__type_support_c.cpp.o
+[3.065s] [ 43%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/response_header__type_support.cpp.o
+[3.065s] [ 44%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_header__type_support.cpp.o
+[3.114s] [ 46%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_lease__type_support.c.o
+[3.155s] [ 47%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_c.dir/rosidl_typesupport_c/unitree_api/msg/response_status__type_support.cpp.o
+[3.210s] [ 48%] Linking CXX shared library libunitree_api__rosidl_typesupport_c.so
+[3.213s] [ 49%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/request_policy__type_support.c.o
+[3.280s] [ 50%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/response__type_support.cpp.o
+[3.287s] [ 51%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_lease__type_support_c.cpp.o
+[3.290s] [ 52%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/response__type_support.c.o
+[3.310s] [ 53%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/response_header__type_support.cpp.o
+[3.360s] [ 53%] Built target unitree_api__rosidl_typesupport_c
+[3.369s] [ 55%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_identity__type_support.cpp.o
+[3.378s] [ 56%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/response_header__type_support.c.o
+[3.449s] [ 57%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/unitree_api/msg/detail/response_status__type_support.c.o
+[3.511s] [ 58%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_lease__type_support.cpp.o
+[3.530s] [ 59%] Linking C shared library libunitree_api__rosidl_typesupport_introspection_c.so
+[3.598s] [ 61%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/unitree_api/msg/response_status__type_support.cpp.o
+[3.605s] [ 60%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_header__type_support.cpp.o
+[3.643s] [ 61%] Built target unitree_api__rosidl_typesupport_introspection_c
+[3.666s] [ 62%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_identity__type_support.cpp.o
+[3.679s] [ 64%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_lease__type_support.cpp.o
+[3.712s] [ 65%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/request_policy__type_support_c.cpp.o
+[3.834s] [ 66%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/request_policy__type_support.cpp.o
+[4.059s] [ 67%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/request_policy__type_support.cpp.o
+[4.131s] [ 68%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/response__type_support.cpp.o
+[4.136s] [ 69%] Linking CXX shared library libunitree_api__rosidl_typesupport_cpp.so
+[4.142s] [ 70%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/response_header__type_support.cpp.o
+[4.233s] [ 70%] Built target unitree_api__rosidl_typesupport_cpp
+[4.234s] [ 71%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/response__type_support_c.cpp.o
+[4.255s] [ 73%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/response__type_support.cpp.o
+[4.333s] [ 74%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/response_header__type_support.cpp.o
+[4.375s] [ 75%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/unitree_api/msg/detail/response_status__type_support.cpp.o
+[4.552s] [ 76%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/response_header__type_support_c.cpp.o
+[4.611s] [ 77%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/unitree_api/msg/detail/dds_fastrtps/response_status__type_support.cpp.o
+[4.642s] [ 78%] Building CXX object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/unitree_api/msg/detail/response_status__type_support_c.cpp.o
+[4.880s] [ 79%] Linking CXX shared library libunitree_api__rosidl_typesupport_introspection_cpp.so
+[5.049s] [ 79%] Built target unitree_api__rosidl_typesupport_introspection_cpp
+[5.155s] [ 80%] Linking CXX shared library libunitree_api__rosidl_typesupport_fastrtps_c.so
+[5.174s] [ 82%] Linking CXX shared library libunitree_api__rosidl_typesupport_fastrtps_cpp.so
+[5.240s] [ 82%] Built target unitree_api__rosidl_typesupport_fastrtps_c
+[5.291s] [ 82%] Built target unitree_api__rosidl_typesupport_fastrtps_cpp
+[5.335s] [ 82%] Built target unitree_api
+[5.383s] [ 83%] Generating Python code for ROS interfaces
+[6.068s] [ 83%] Built target unitree_api__py
+[6.114s] [ 84%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_request_s.c.o
+[6.117s] [ 85%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_request_header_s.c.o
+[6.117s] [ 86%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_request_identity_s.c.o
+[6.123s] [ 87%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_request_lease_s.c.o
+[6.127s] [ 88%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_response_header_s.c.o
+[6.129s] [ 89%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_request_policy_s.c.o
+[6.133s] [ 91%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_response_s.c.o
+[6.160s] [ 92%] Building C object CMakeFiles/unitree_api__rosidl_generator_py.dir/rosidl_generator_py/unitree_api/msg/_response_status_s.c.o
+[6.316s] [ 93%] Linking C shared library rosidl_generator_py/unitree_api/libunitree_api__rosidl_generator_py.so
+[6.389s] [ 93%] Built target unitree_api__rosidl_generator_py
+[6.436s] [ 94%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/unitree_api/_unitree_api_s.ep.rosidl_typesupport_introspection_c.c.o
+[6.438s] [ 95%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/unitree_api/_unitree_api_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[6.444s] [ 96%] Building C object CMakeFiles/unitree_api__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/unitree_api/_unitree_api_s.ep.rosidl_typesupport_c.c.o
+[6.538s] [ 97%] Linking C shared library rosidl_generator_py/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.627s] [ 97%] Built target unitree_api__rosidl_typesupport_introspection_c__pyext
+[6.644s] [ 98%] Linking C shared library rosidl_generator_py/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.662s] [100%] Linking C shared library rosidl_generator_py/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.692s] [100%] Built target unitree_api__rosidl_typesupport_c__pyext
+[6.745s] [100%] Built target unitree_api__rosidl_typesupport_fastrtps_c__pyext
+[6.781s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api -- -j8 -l8
+[6.806s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api
+[6.816s] -- Install configuration: ""
+[6.817s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/ament_index/resource_index/rosidl_interfaces/unitree_api
+[6.818s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api
+[6.818s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg
+[6.818s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_header.h
+[6.819s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__type_support.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__type_support.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__type_support.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__type_support.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__functions.c
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__struct.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__struct.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__functions.c
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__struct.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__type_support.h
+[6.820s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__functions.c
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__functions.c
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__struct.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__functions.c
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__functions.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__functions.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__functions.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__type_support.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__functions.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__struct.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__struct.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__functions.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__type_support.h
+[6.821s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__functions.c
+[6.822s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__struct.h
+[6.822s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__struct.h
+[6.822s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__type_support.h
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__functions.h
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__functions.h
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__functions.c
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__functions.h
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__functions.c
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_lease.h
+[6.823s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request.h
+[6.824s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_identity.h
+[6.824s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/response_status.h
+[6.824s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/response_header.h
+[6.824s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/rosidl_generator_c__visibility_control.h
+[6.824s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/response.h
+[6.824s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_policy.h
+[6.825s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/library_path.sh
+[6.825s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/library_path.dsv
+[6.825s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_generator_c.so
+[6.825s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_generator_c.so" to ""
+[6.825s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api
+[6.826s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg
+[6.827s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__rosidl_typesupport_fastrtps_c.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.828s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_c.so
+[6.828s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_c.so" to ""
+[6.829s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api
+[6.829s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_header.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/response_header.hpp
+[6.829s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__traits.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__builder.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__type_support.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__traits.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__type_support.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__type_support.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__builder.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__type_support.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__builder.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__traits.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__builder.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__builder.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__builder.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__type_support.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__struct.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__type_support.hpp
+[6.829s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__struct.hpp
+[6.830s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__traits.hpp
+[6.830s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__traits.hpp
+[6.831s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__type_support.hpp
+[6.831s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__type_support.hpp
+[6.831s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__traits.hpp
+[6.831s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__traits.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__traits.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__builder.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__builder.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/response.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_policy.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_lease.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/response_status.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/request_identity.hpp
+[6.832s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api
+[6.832s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg
+[6.832s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/dds_fastrtps
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__rosidl_typesupport_fastrtps_cpp.hpp
+[6.832s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__rosidl_typesupport_fastrtps_cpp.hpp
+[6.833s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.833s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_cpp.so
+[6.833s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.833s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api
+[6.834s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg
+[6.834s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail
+[6.834s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__rosidl_typesupport_introspection_c.h
+[6.834s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__rosidl_typesupport_introspection_c.h
+[6.834s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__type_support.c
+[6.835s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__rosidl_typesupport_introspection_c.h
+[6.835s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__rosidl_typesupport_introspection_c.h
+[6.835s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__type_support.c
+[6.835s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__type_support.c
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__type_support.c
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__rosidl_typesupport_introspection_c.h
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__type_support.c
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__type_support.c
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__rosidl_typesupport_introspection_c.h
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__type_support.c
+[6.836s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__rosidl_typesupport_introspection_c.h
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__type_support.c
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__rosidl_typesupport_introspection_c.h
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_c.so
+[6.837s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_c.so" to ""
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_c.so
+[6.837s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_c.so" to ""
+[6.837s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api
+[6.837s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg
+[6.837s] -- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__type_support.cpp
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__rosidl_typesupport_introspection_cpp.hpp
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_identity__rosidl_typesupport_introspection_cpp.hpp
+[6.837s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__rosidl_typesupport_introspection_cpp.hpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_status__type_support.cpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__rosidl_typesupport_introspection_cpp.hpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__rosidl_typesupport_introspection_cpp.hpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__type_support.cpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request__rosidl_typesupport_introspection_cpp.hpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response_header__type_support.cpp
+[6.838s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__rosidl_typesupport_introspection_cpp.hpp
+[6.839s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/response__type_support.cpp
+[6.839s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_lease__type_support.cpp
+[6.840s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__rosidl_typesupport_introspection_cpp.hpp
+[6.840s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_header__type_support.cpp
+[6.841s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/include/unitree_api/unitree_api/msg/detail/request_policy__type_support.cpp
+[6.841s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_cpp.so
+[6.841s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_introspection_cpp.so" to ""
+[6.841s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_cpp.so
+[6.841s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_typesupport_cpp.so" to ""
+[6.841s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/pythonpath.sh
+[6.841s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/pythonpath.dsv
+[6.841s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api-0.0.0-py3.10.egg-info
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api-0.0.0-py3.10.egg-info/top_level.txt
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api-0.0.0-py3.10.egg-info/PKG-INFO
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_lease.py
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_lease_s.c
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_identity.py
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_status_s.c
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_header.py
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_status.py
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_header_s.c
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request.py
+[6.842s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response.py
+[6.843s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_policy_s.c
+[6.843s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_identity_s.c
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/__init__.py
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_s.c
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_header_s.c
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_s.c
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_header.py
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_policy.py
+[6.844s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/libunitree_api__rosidl_generator_py.so
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/_unitree_api_s.ep.rosidl_typesupport_c.c
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/_unitree_api_s.ep.rosidl_typesupport_introspection_c.c
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/__init__.py
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/_unitree_api_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.848s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.879s] Listing '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/__init__.py'...
+[6.879s] Listing '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/__init__.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_header.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_identity.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_lease.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_request_policy.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_header.py'...
+[6.879s] Compiling '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/msg/_response_status.py'...
+[6.884s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.884s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.884s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.884s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.884s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.884s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages/unitree_api/unitree_api_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_generator_py.so
+[6.885s] -- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/libunitree_api__rosidl_generator_py.so" to ""
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/ament_index/resource_index/rust_packages/unitree_api
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/src
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/src/msg
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/src/msg/rmw.rs
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/src/msg.rs
+[6.885s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/src/lib.rs
+[6.887s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/Cargo.toml
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/rust/build.rs
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/Request.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestHeader.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestIdentity.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestLease.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestPolicy.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/Response.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/ResponseHeader.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/ResponseStatus.idl
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/Request.msg
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestHeader.msg
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestIdentity.msg
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestLease.msg
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/RequestPolicy.msg
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/Response.msg
+[6.888s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/ResponseHeader.msg
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/ResponseStatus.msg
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/Request_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestIdentity_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestHeader_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestPolicy_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/ResponseHeader_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/ResponseStatus_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/Response_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/msg/dds_connext/RequestLease_.idl
+[6.890s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/ament_index/resource_index/package_run_dependencies/unitree_api
+[6.894s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/ament_index/resource_index/parent_prefix_path/unitree_api
+[6.894s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/ament_prefix_path.sh
+[6.894s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/ament_prefix_path.dsv
+[6.894s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/path.sh
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/environment/path.dsv
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/local_setup.bash
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/local_setup.sh
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/local_setup.zsh
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/local_setup.dsv
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.dsv
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/ament_index/resource_index/packages/unitree_api
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_generator_cExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_generator_cExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_typesupport_fastrtps_cExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_generator_cppExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cppExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cppExport.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_api__rosidl_typesupport_cppExport-noconfig.cmake
+[6.895s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_generator_pyExport.cmake
+[6.899s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/export_unitree_api__rosidl_generator_pyExport-noconfig.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/rosidl_cmake-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_libraries-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/ament_cmake_export_targets-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_apiConfig.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake/unitree_apiConfig-version.cmake
+[6.904s] -- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.xml
+[6.904s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api

@@ -1,0 +1,145 @@
+[0.000000] (-) TimerEvent: {}
+[0.001097] (-) JobUnselected: {'identifier': 'aws_robomaker_small_warehouse_world'}
+[0.001323] (-) JobUnselected: {'identifier': 'champ'}
+[0.001361] (-) JobUnselected: {'identifier': 'champ_base'}
+[0.001385] (-) JobUnselected: {'identifier': 'champ_bringup'}
+[0.001395] (-) JobUnselected: {'identifier': 'champ_config'}
+[0.001439] (-) JobUnselected: {'identifier': 'champ_gazebo'}
+[0.001450] (-) JobUnselected: {'identifier': 'champ_navigation'}
+[0.001461] (champ_msgs) JobQueued: {'identifier': 'champ_msgs', 'dependencies': OrderedDict()}
+[0.001472] (go2_description) JobQueued: {'identifier': 'go2_description', 'dependencies': OrderedDict()}
+[0.001482] (champ_msgs) JobStarted: {'identifier': 'champ_msgs'}
+[0.005675] (go2_description) JobStarted: {'identifier': 'go2_description'}
+[0.008604] (champ_msgs) JobProgress: {'identifier': 'champ_msgs', 'progress': 'cmake'}
+[0.008961] (champ_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ_msgs', '-DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs'], 'cwd': '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/whale'), ('ANTHROPIC_MODEL', 'glm-5.1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'whale'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.118'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/whale'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/whale/sofeware'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9985406e-1.11-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'glm-5-turbo'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', '1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1174'), ('SYSTEMD_EXEC_PID', '1367'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11355'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'whale'), ('JOURNAL_STREAM', '8:21218'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'whale'), ('ANTHROPIC_BASE_URL', 'https://open.bigmodel.cn/api/anthropic'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'glm-5.1'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.opencode/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.local/share/pnpm:/home/whale/.opencode/bin:/home/whale/.cargo/bin:/home/whale/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/whale-virtual-machine:@/tmp/.ICE-unix/1334,unix/whale-virtual-machine:/tmp/.ICE-unix/1334'), ('INVOCATION_ID', '3067fd80174f4392a04303f1f8ae33f2'), ('PAPERSIZE', 'a4'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'glm-4.7'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FJY7N3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', '6a15af9bdabe44dab7ac6744c4bd7ab5.yVo3sG13Xxow9dqb'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VIRTUAL_ENV', '/usr'), ('ANTHROPIC_REASONING_MODEL', 'glm-5.1'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/whale/.config/Code/CachedData/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/whale/.vscode/extensions/anthropic.claude-code-2.1.118-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PNPM_HOME', '/home/whale/.local/share/pnpm'), ('VSCODE_PID', '11355'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.011388] (go2_description) JobProgress: {'identifier': 'go2_description', 'progress': 'cmake'}
+[0.011666] (go2_description) Command: {'cmd': ['/usr/bin/cmake', '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description', '-DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description'], 'cwd': '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/go2_description', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/whale'), ('ANTHROPIC_MODEL', 'glm-5.1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'whale'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.118'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/whale'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/whale/sofeware'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9985406e-1.11-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'glm-5-turbo'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', '1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1174'), ('SYSTEMD_EXEC_PID', '1367'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11355'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'whale'), ('JOURNAL_STREAM', '8:21218'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'whale'), ('ANTHROPIC_BASE_URL', 'https://open.bigmodel.cn/api/anthropic'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'glm-5.1'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/opt/ros/humble/bin:/usr/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.opencode/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.local/share/pnpm:/home/whale/.opencode/bin:/home/whale/.cargo/bin:/home/whale/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/whale-virtual-machine:@/tmp/.ICE-unix/1334,unix/whale-virtual-machine:/tmp/.ICE-unix/1334'), ('INVOCATION_ID', '3067fd80174f4392a04303f1f8ae33f2'), ('PAPERSIZE', 'a4'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'glm-4.7'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FJY7N3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', '6a15af9bdabe44dab7ac6744c4bd7ab5.yVo3sG13Xxow9dqb'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VIRTUAL_ENV', '/usr'), ('ANTHROPIC_REASONING_MODEL', 'glm-5.1'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/go2_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/whale/.config/Code/CachedData/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/whale/.vscode/extensions/anthropic.claude-code-2.1.118-linux-x64/resources/native-binary/claude'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PNPM_HOME', '/home/whale/.local/share/pnpm'), ('VSCODE_PID', '11355'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.060793] (champ_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.061079] (go2_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.100442] (-) TimerEvent: {}
+[0.118214] (go2_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.122314] (champ_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.125217] (go2_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.129229] (champ_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.194627] (champ_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.198738] (go2_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.199607] (champ_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.199796] (-) TimerEvent: {}
+[0.199930] (champ_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.200170] (champ_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.202114] (champ_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.203198] (go2_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.203374] (go2_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.203626] (go2_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.205880] (go2_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.269412] (champ_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.273546] (champ_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.273745] (champ_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.274181] (champ_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.275560] (champ_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.276376] (go2_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.280993] (go2_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.281229] (go2_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.281641] (go2_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.282976] (go2_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.300085] (-) TimerEvent: {}
+[0.376482] (champ_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.386634] (go2_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.400236] (-) TimerEvent: {}
+[0.496378] (champ_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.498902] (champ_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.500346] (-) TimerEvent: {}
+[0.508979] (champ_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.523507] (go2_description) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.588440] (champ_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600536] (-) TimerEvent: {}
+[0.638463] (go2_description) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.643397] (go2_description) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.645598] (champ_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[0.663302] (go2_description) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.682901] (go2_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.700695] (-) TimerEvent: {}
+[0.704563] (go2_description) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.707976] (champ_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[0.800844] (-) TimerEvent: {}
+[0.830176] (go2_description) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.844113] (go2_description) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900986] (-) TimerEvent: {}
+[1.001276] (-) TimerEvent: {}
+[1.055922] (go2_description) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.101545] (-) TimerEvent: {}
+[1.105620] (go2_description) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.201798] (-) TimerEvent: {}
+[1.254537] (go2_description) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.291526] (go2_description) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.302353] (-) TimerEvent: {}
+[1.403685] (-) TimerEvent: {}
+[1.504950] (-) TimerEvent: {}
+[1.567426] (champ_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.573717] (go2_description) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.574915] (go2_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.605153] (-) TimerEvent: {}
+[1.705704] (-) TimerEvent: {}
+[1.806428] (-) TimerEvent: {}
+[1.859220] (go2_description) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.861607] (go2_description) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.906697] (-) TimerEvent: {}
+[2.007227] (-) TimerEvent: {}
+[2.081847] (go2_description) StdoutLine: {'line': b'-- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)\n'}
+[2.099301] (go2_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[2.107762] (-) TimerEvent: {}
+[2.208366] (-) TimerEvent: {}
+[2.262705] (go2_description) StderrLine: {'line': b'CMake Error at CMakeLists.txt:33 (find_package):\n'}
+[2.263265] (go2_description) StderrLine: {'line': b'  By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[2.263462] (go2_description) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "xacro", but\n'}
+[2.263609] (go2_description) StderrLine: {'line': b'  CMake did not find one.\n'}
+[2.263769] (go2_description) StderrLine: {'line': b'\n'}
+[2.263919] (go2_description) StderrLine: {'line': b'  Could not find a package configuration file provided by "xacro" with any of\n'}
+[2.264726] (go2_description) StderrLine: {'line': b'  the following names:\n'}
+[2.264891] (go2_description) StderrLine: {'line': b'\n'}
+[2.265090] (go2_description) StderrLine: {'line': b'    xacroConfig.cmake\n'}
+[2.265288] (go2_description) StderrLine: {'line': b'    xacro-config.cmake\n'}
+[2.265415] (go2_description) StderrLine: {'line': b'\n'}
+[2.265543] (go2_description) StderrLine: {'line': b'  Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set\n'}
+[2.265660] (go2_description) StderrLine: {'line': b'  "xacro_DIR" to a directory containing one of the above files.  If "xacro"\n'}
+[2.265774] (go2_description) StderrLine: {'line': b'  provides a separate development package or SDK, be sure it has been\n'}
+[2.265937] (go2_description) StderrLine: {'line': b'  installed.\n'}
+[2.266123] (go2_description) StderrLine: {'line': b'\n'}
+[2.266284] (go2_description) StderrLine: {'line': b'\n'}
+[2.266489] (go2_description) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[2.266689] (go2_description) StdoutLine: {'line': b'See also "/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/go2_description/CMakeFiles/CMakeOutput.log".\n'}
+[2.289535] (go2_description) CommandEnded: {'returncode': 1}
+[2.303767] (champ_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.308626] (-) TimerEvent: {}
+[2.354683] (go2_description) JobEnded: {'identifier': 'go2_description', 'rc': 1}
+[2.408833] (-) TimerEvent: {}
+[2.510259] (-) TimerEvent: {}
+[2.610837] (-) TimerEvent: {}
+[2.711379] (-) TimerEvent: {}
+[2.811781] (-) TimerEvent: {}
+[2.912145] (-) TimerEvent: {}
+[3.013902] (-) TimerEvent: {}
+[3.114265] (-) TimerEvent: {}
+[3.209817] (champ_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.214438] (-) TimerEvent: {}
+[3.253550] (champ_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[3.255871] (champ_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[3.314695] (-) TimerEvent: {}
+[3.323000] (champ_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[3.323495] (champ_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[3.323666] (champ_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[3.323817] (champ_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[3.370832] (champ_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[3.415467] (-) TimerEvent: {}
+[3.516895] (-) TimerEvent: {}
+[3.617409] (-) TimerEvent: {}
+[3.717909] (-) TimerEvent: {}
+[3.773568] (champ_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.800177] (champ_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.818225] (-) TimerEvent: {}
+[3.919377] (-) TimerEvent: {}
+[3.965934] (champ_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[4.012729] (champ_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs\n'}
+[4.019815] (-) TimerEvent: {}
+[4.032351] (champ_msgs) JobEnded: {'identifier': 'champ_msgs', 'rc': 'SIGINT'}
+[4.044309] (-) EventReactorShutdown: {}

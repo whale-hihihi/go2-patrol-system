@@ -1,0 +1,45 @@
+[0.028s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ_navigation -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation
+[0.090s] -- The C compiler identification is GNU 11.4.0
+[0.142s] -- The CXX compiler identification is GNU 11.4.0
+[0.148s] -- Detecting C compiler ABI info
+[0.217s] -- Detecting C compiler ABI info - done
+[0.219s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.219s] -- Detecting C compile features
+[0.219s] -- Detecting C compile features - done
+[0.222s] -- Detecting CXX compiler ABI info
+[0.295s] -- Detecting CXX compiler ABI info - done
+[0.300s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.301s] -- Detecting CXX compile features
+[0.301s] -- Detecting CXX compile features - done
+[0.305s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.418s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.492s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.582s] -- Configuring done
+[0.584s] -- Generating done
+[0.585s] -- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation
+[0.589s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ_navigation -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation
+[0.590s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation -- -j8 -l8
+[0.635s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation -- -j8 -l8
+[0.645s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation
+[0.651s] -- Install configuration: "Release"
+[0.651s] -- Execute custom install script
+[0.651s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/launch/navigate.launch.py
+[0.658s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/rviz/navigation.rviz
+[0.667s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/rviz/navigation2.rviz
+[0.674s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/rviz/navigation_minimal.rviz
+[0.682s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/ament_index/resource_index/package_run_dependencies/champ_navigation
+[0.690s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/ament_index/resource_index/parent_prefix_path/champ_navigation
+[0.698s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/environment/ament_prefix_path.sh
+[0.711s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/environment/ament_prefix_path.dsv
+[0.723s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/environment/path.sh
+[0.731s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/environment/path.dsv
+[0.740s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/local_setup.bash
+[0.748s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/local_setup.sh
+[0.759s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/local_setup.zsh
+[0.766s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/local_setup.dsv
+[0.773s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/package.dsv
+[0.780s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/ament_index/resource_index/packages/champ_navigation
+[0.788s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/cmake/champ_navigationConfig.cmake
+[0.795s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/cmake/champ_navigationConfig-version.cmake
+[0.802s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_navigation/share/champ_navigation/package.xml
+[0.812s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_navigation

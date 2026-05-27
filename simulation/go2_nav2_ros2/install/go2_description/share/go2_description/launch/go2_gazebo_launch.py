@@ -1,0 +1,1 @@
+/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/launch/go2_gazebo_launch.py

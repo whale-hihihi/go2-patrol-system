@@ -1,0 +1,237 @@
+[0.024s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/aws-robomaker-small-warehouse-world -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world
+[0.072s] -- The C compiler identification is GNU 11.4.0
+[0.135s] -- The CXX compiler identification is GNU 11.4.0
+[0.147s] -- Detecting C compiler ABI info
+[0.223s] -- Detecting C compiler ABI info - done
+[0.233s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.233s] -- Detecting C compile features
+[0.234s] -- Detecting C compile features - done
+[0.236s] -- Detecting CXX compiler ABI info
+[0.308s] -- Detecting CXX compiler ABI info - done
+[0.314s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.316s] -- Detecting CXX compile features
+[0.316s] -- Detecting CXX compile features - done
+[0.317s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.471s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.533s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.553s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[0.584s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.585s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.592s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.601s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.612s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.651s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.652s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.718s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.739s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.770s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.775s] -- Looking for pthread.h
+[0.838s] -- Looking for pthread.h - found
+[0.838s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.902s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.902s] -- Found Threads: TRUE  
+[0.956s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[0.956s] -- Checking for module 'bullet>=2.82'
+[0.963s] --   Found bullet, version 3.05
+[1.071s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[1.125s] -- Found assimp: /usr/include (found version "5.2.0") 
+[1.144s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[1.182s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[1.338s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[1.349s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.371s] -- Searching for dependencies of ignition-math6
+[1.374s] -- Looking for OGRE...
+[1.374s] -- OGRE_PREFIX_WATCH changed.
+[1.383s] -- Checking for module 'OGRE'
+[1.421s] --   Found OGRE, version 1.9.0
+[1.470s] -- Found Ogre Ghadamon (1.9.0)
+[1.486s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[1.486s] -- Looking for OGRE_Paging...
+[1.491s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[1.491s] -- Looking for OGRE_Terrain...
+[1.498s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[1.498s] -- Looking for OGRE_Property...
+[1.498s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[1.499s] -- Looking for OGRE_RTShaderSystem...
+[1.503s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[1.503s] -- Looking for OGRE_Volume...
+[1.507s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[1.507s] -- Looking for OGRE_Overlay...
+[1.512s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[1.601s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.601s] -- Looking for ignition-transport8 -- found version 8.2.1
+[1.601s] -- Searching for dependencies of ignition-transport8
+[1.618s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[1.626s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[1.631s] -- Checking for module 'libzmq >= 4'
+[1.666s] --   Found libzmq , version 4.3.4
+[1.723s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[1.734s] -- Checking for module 'uuid'
+[1.754s] --   Found uuid, version 2.37.2
+[1.827s] -- Found UUID: TRUE  
+[1.829s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.830s] -- Searching for dependencies of ignition-msgs5
+[1.848s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.856s] -- Checking for module 'tinyxml2'
+[1.884s] --   Found tinyxml2, version 9.0.0
+[1.936s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[1.937s] -- Looking for ignition-common3 -- found version 3.14.0
+[1.937s] -- Searching for dependencies of ignition-common3
+[1.939s] -- Looking for dlfcn.h - found
+[1.940s] -- Looking for libdl - found
+[1.941s] -- Found DL: TRUE  
+[1.950s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[1.950s] -- Searching for <ignition-common3> component [graphics]
+[1.952s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[1.952s] -- Searching for dependencies of ignition-common3-graphics
+[1.952s] -- Looking for ignition-math6 -- found version 6.15.1
+[1.954s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[1.954s] -- Searching for dependencies of ignition-fuel_tools4
+[2.064s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[2.077s] -- Checking for module 'jsoncpp'
+[2.109s] --   Found jsoncpp, version 1.9.5
+[2.167s] -- Found JSONCPP: TRUE  
+[2.185s] -- Checking for module 'libzip'
+[2.219s] --   Found libzip, version 1.7.3
+[2.316s] -- Found ZIP: TRUE  
+[2.316s] -- Looking for ignition-common3 -- found version 3.14.0
+[2.316s] -- Looking for ignition-math6 -- found version 6.15.1
+[2.316s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[2.329s] -- Gazebo version: 11.10
+[2.329s] -- Checking for module 'tbb'
+[2.364s] --   Found tbb, version 2021.5.0
+[2.688s] -- Configuring done
+[2.697s] -- Generating done
+[2.703s] -- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world
+[2.714s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/aws-robomaker-small-warehouse-world -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world
+[2.722s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world -- -j8 -l8
+[2.798s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world -- -j8 -l8
+[2.798s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world
+[2.806s] -- Install configuration: "Release"
+[2.806s] -- Execute custom install script
+[2.807s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/.DS_Store
+[2.814s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/.DS_Store
+[2.834s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/materials/.DS_Store
+[2.856s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/materials/textures/aws_robomaker_warehouse_Bucket_01.png
+[2.886s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/meshes/aws_robomaker_warehouse_Bucket_01_collision.DAE
+[2.913s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/meshes/aws_robomaker_warehouse_Bucket_01_visual.DAE
+[2.976s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/model.config
+[3.037s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Bucket_01/model.sdf
+[3.048s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/.DS_Store
+[3.103s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/materials/.DS_Store
+[3.114s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/.DS_Store
+[3.145s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_01.png
+[3.222s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_02.png
+[3.251s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/materials/textures/aws_robomaker_warehouse_ClutteringA_03.png
+[3.296s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/meshes/aws_robomaker_warehouse_ClutteringA_01_collision.DAE
+[3.311s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/meshes/aws_robomaker_warehouse_ClutteringA_01_visual.DAE
+[3.322s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/model.config
+[3.363s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringA_01/model.sdf
+[3.510s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringC_01/materials/textures/aws_robomaker_warehouse_ClutteringC_01.png
+[3.599s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringC_01/materials/textures/aws_robomaker_warehouse_ClutteringC_02.png
+[3.651s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringC_01/meshes/aws_robomaker_warehouse_ClutteringC_01_collision.DAE
+[3.769s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringC_01/meshes/aws_robomaker_warehouse_ClutteringC_01_visual.DAE
+[3.848s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringC_01/model.config
+[3.922s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringC_01/model.sdf
+[4.028s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringD_01/materials/textures/aws_robomaker_warehouse_ClutteringD_01.png
+[4.150s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringD_01/materials/textures/aws_robomaker_warehouse_ClutteringD_02.png
+[4.200s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringD_01/meshes/aws_robomaker_warehouse_ClutteringD_01_collision.DAE
+[4.257s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringD_01/meshes/aws_robomaker_warehouse_ClutteringD_01_visual.DAE
+[4.327s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringD_01/model.config
+[4.422s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ClutteringD_01/model.sdf
+[4.501s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/materials/.DS_Store
+[4.584s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_01.png
+[4.674s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_02.png
+[4.813s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_03.png
+[4.850s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_03.psd
+[4.882s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/materials/textures/aws_robomaker_warehouse_DeskC_04.png
+[4.935s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_collision.DAE
+[4.967s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/meshes/aws_robomaker_warehouse_DeskC_01_visual.DAE
+[5.000s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/model.config
+[5.077s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_DeskC_01/model.sdf
+[5.129s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_GroundB_01/materials/textures/aws_robomaker_warehouse_GroundB_01.png
+[5.178s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_GroundB_01/materials/textures/aws_robomaker_warehouse_GroundB_02.png
+[5.255s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_GroundB_01/meshes/aws_robomaker_warehouse_GroundB_01_collision.DAE
+[5.327s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_GroundB_01/meshes/aws_robomaker_warehouse_GroundB_01_visual.DAE
+[5.388s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_GroundB_01/model.config
+[5.537s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_GroundB_01/model.sdf
+[5.621s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Lamp_01/materials/textures/aws_robomaker_warehouse_Lamp_01.png
+[5.669s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Lamp_01/meshes/aws_robomaker_warehouse_Lamp_01_collision.DAE
+[5.819s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Lamp_01/meshes/aws_robomaker_warehouse_Lamp_01_visual.DAE
+[5.917s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Lamp_01/model.config
+[5.973s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_Lamp_01/model.sdf
+[6.038s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/.DS_Store
+[6.071s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/materials/.DS_Store
+[6.092s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/materials/textures/aws_robomaker_warehouse_PalletJackB_01.png
+[6.113s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/materials/textures/aws_robomaker_warehouse_PalletJackB_02.png
+[6.143s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/meshes/aws_robomaker_warehouse_PalletJackB_01_collision.DAE
+[6.194s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/meshes/aws_robomaker_warehouse_PalletJackB_01_visual.DAE
+[6.206s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/model.config
+[6.251s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_PalletJackB_01/model.sdf
+[6.338s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_RoofB_01/materials/textures/aws_robomaker_warehouse_RoofB_01.png
+[6.407s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_RoofB_01/meshes/aws_robomaker_warehouse_RoofB_01_collision.DAE
+[6.469s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_RoofB_01/meshes/aws_robomaker_warehouse_RoofB_01_visual.DAE
+[6.562s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_RoofB_01/model.config
+[6.627s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_RoofB_01/model.sdf
+[6.670s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_01.png
+[6.732s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_02.png
+[6.775s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_03.png
+[6.847s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/materials/textures/aws_robomaker_warehouse_ShelfD_04.png
+[6.928s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/meshes/aws_robomaker_warehouse_ShelfD_01_collision.DAE
+[7.014s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/meshes/aws_robomaker_warehouse_ShelfD_01_visual.DAE
+[7.099s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/model.config
+[7.152s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfD_01/model.sdf
+[7.248s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/.DS_Store
+[7.287s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/materials/.DS_Store
+[7.353s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_01.png
+[7.389s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_02.png
+[7.451s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_03.png
+[7.498s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/materials/textures/aws_robomaker_warehouse_ShelfE_04.png
+[7.539s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_collision.DAE
+[7.563s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/meshes/aws_robomaker_warehouse_ShelfE_01_visual.DAE
+[7.616s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/model.config
+[7.828s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfE_01/model.sdf
+[7.828s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_01.png
+[7.828s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_02.png
+[8.100s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/materials/textures/aws_robomaker_warehouse_ShelfF_03.png
+[8.244s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/meshes/aws_robomaker_warehouse_ShelfF_01_collision.DAE
+[8.314s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/meshes/aws_robomaker_warehouse_ShelfF_01_visual.DAE
+[8.406s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/model.config
+[8.464s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_ShelfF_01/model.sdf
+[8.566s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_TrashCanC_01/materials/textures/aws_robomaker_warehouse_TrashCanC_01.png
+[8.615s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_TrashCanC_01/meshes/aws_robomaker_warehouse_TrashCanC_01_collision.DAE
+[8.652s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_TrashCanC_01/meshes/aws_robomaker_warehouse_TrashCanC_01_visual.DAE
+[8.803s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_TrashCanC_01/model.config
+[8.879s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_TrashCanC_01/model.sdf
+[8.946s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_WallB_01/materials/textures/aws_robomaker_warehouse_WallB_01.png
+[9.064s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_WallB_01/meshes/aws_robomaker_warehouse_WallB_01_collision.DAE
+[9.133s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_WallB_01/meshes/aws_robomaker_warehouse_WallB_01_visual.DAE
+[9.188s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_WallB_01/model.config
+[9.260s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models/aws_robomaker_warehouse_WallB_01/model.sdf
+[9.310s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/worlds/no_roof_small_warehouse/no_roof_small_warehouse.world
+[9.381s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/worlds/small_warehouse/small_warehouse.world
+[9.460s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/.DS_Store
+[9.543s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/002/map.pgm
+[9.650s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/002/map.yaml
+[9.736s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/005/map.pgm
+[9.802s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/005/map.yaml
+[9.853s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/005/map_rotated.pgm
+[9.891s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/maps/005/map_rotated.png
+[9.967s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/environment/aws_robomaker_small_warehouse_world.dsv
+[10.017s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/ament_index/resource_index/package_run_dependencies/aws_robomaker_small_warehouse_world
+[10.077s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/ament_index/resource_index/parent_prefix_path/aws_robomaker_small_warehouse_world
+[10.109s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/environment/ament_prefix_path.sh
+[10.172s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/environment/ament_prefix_path.dsv
+[10.203s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/environment/path.sh
+[10.239s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/environment/path.dsv
+[10.267s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/local_setup.bash
+[10.322s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/local_setup.sh
+[10.383s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/local_setup.zsh
+[10.442s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/local_setup.dsv
+[10.476s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.dsv
+[10.504s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/ament_index/resource_index/packages/aws_robomaker_small_warehouse_world
+[10.601s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.639s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/cmake/aws_robomaker_small_warehouse_worldConfig.cmake
+[10.673s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/cmake/aws_robomaker_small_warehouse_worldConfig-version.cmake
+[10.706s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.xml
+[10.746s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/aws_robomaker_small_warehouse_world

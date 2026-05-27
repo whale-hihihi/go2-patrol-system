@@ -1,0 +1,1 @@
+/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs/rosidl_generator_py/champ_msgs/msg/_pid_s.c

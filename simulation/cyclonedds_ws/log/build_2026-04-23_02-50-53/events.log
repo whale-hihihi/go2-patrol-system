@@ -1,0 +1,695 @@
+[0.000000] (-) TimerEvent: {}
+[0.000075] (-) JobUnselected: {'identifier': 'rmw_cyclonedds_cpp'}
+[0.000105] (cyclonedds) JobQueued: {'identifier': 'cyclonedds', 'dependencies': OrderedDict()}
+[0.000874] (cyclonedds) JobStarted: {'identifier': 'cyclonedds'}
+[0.010091] (cyclonedds) JobProgress: {'identifier': 'cyclonedds', 'progress': 'cmake'}
+[0.010658] (cyclonedds) Command: {'cmd': ['/usr/bin/cmake', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/cyclonedds', '-DBUILD_IDLC=AUTO', '-DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds'], 'cwd': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/whale'), ('ANTHROPIC_MODEL', 'glm-5.1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'whale'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.118'), ('SHLVL', '0'), ('HOME', '/home/whale'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9985406e-1.11-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'glm-5-turbo'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', '1'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1174'), ('SYSTEMD_EXEC_PID', '1367'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11355'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'whale'), ('JOURNAL_STREAM', '8:21218'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'whale'), ('ANTHROPIC_BASE_URL', 'https://open.bigmodel.cn/api/anthropic'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'glm-5.1'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/usr/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.opencode/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.local/share/pnpm:/home/whale/.opencode/bin:/home/whale/.cargo/bin:/home/whale/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/whale-virtual-machine:@/tmp/.ICE-unix/1334,unix/whale-virtual-machine:/tmp/.ICE-unix/1334'), ('INVOCATION_ID', '3067fd80174f4392a04303f1f8ae33f2'), ('PAPERSIZE', 'a4'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'glm-4.7'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FJY7N3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', '6a15af9bdabe44dab7ac6744c4bd7ab5.yVo3sG13Xxow9dqb'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VIRTUAL_ENV', '/usr'), ('ANTHROPIC_REASONING_MODEL', 'glm-5.1'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/whale/.config/Code/CachedData/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/whale/.vscode/extensions/anthropic.claude-code-2.1.118-linux-x64/resources/native-binary/claude'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PNPM_HOME', '/home/whale/.local/share/pnpm'), ('VSCODE_PID', '11355')]), 'shell': False}
+[0.070631] (cyclonedds) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.079218] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099807] (-) TimerEvent: {}
+[0.141161] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.145039] (cyclonedds) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.145282] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.145526] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.146139] (cyclonedds) StdoutLine: {'line': b"-- Setting build type to 'RelWithDebInfo' as none was specified.\n"}
+[0.154475] (cyclonedds) StdoutLine: {'line': b'-- Looking for getopt.h\n'}
+[0.200031] (-) TimerEvent: {}
+[0.234773] (cyclonedds) StdoutLine: {'line': b'-- Looking for getopt.h - found\n'}
+[0.300131] (-) TimerEvent: {}
+[0.304865] (cyclonedds) StdoutLine: {'line': b'-- Building with OpenSSL support\n'}
+[0.320113] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h\n'}
+[0.383253] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h - found\n'}
+[0.383487] (cyclonedds) StdoutLine: {'line': b'-- Looking for inttypes.h\n'}
+[0.400255] (-) TimerEvent: {}
+[0.443579] (cyclonedds) StdoutLine: {'line': b'-- Looking for inttypes.h - found\n'}
+[0.443862] (cyclonedds) StdoutLine: {'line': b'-- Looking for sys/types.h\n'}
+[0.500368] (-) TimerEvent: {}
+[0.506540] (cyclonedds) StdoutLine: {'line': b'-- Looking for sys/types.h - found\n'}
+[0.506763] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h\n'}
+[0.567917] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h - found\n'}
+[0.568125] (cyclonedds) StdoutLine: {'line': b'-- Looking for stddef.h\n'}
+[0.600637] (-) TimerEvent: {}
+[0.630846] (cyclonedds) StdoutLine: {'line': b'-- Looking for stddef.h - found\n'}
+[0.630962] (cyclonedds) StdoutLine: {'line': b'-- Check size of intmax_t\n'}
+[0.693035] (cyclonedds) StdoutLine: {'line': b'-- Check size of intmax_t - done\n'}
+[0.694284] (cyclonedds) StdoutLine: {'line': b'-- Looking for stpcpy\n'}
+[0.700728] (-) TimerEvent: {}
+[0.760037] (cyclonedds) StdoutLine: {'line': b'-- Looking for stpcpy - found\n'}
+[0.760426] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcpy\n'}
+[0.790078] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcpy - not found\n'}
+[0.790407] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcat\n'}
+[0.800818] (-) TimerEvent: {}
+[0.820133] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcat - not found\n'}
+[0.821026] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY\n'}
+[0.880930] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success\n'}
+[0.881392] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY\n'}
+[0.900951] (-) TimerEvent: {}
+[0.939043] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Failed\n'}
+[0.939379] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_DEPRECATED_ATTR\n'}
+[1.000193] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success\n'}
+[1.001039] (-) TimerEvent: {}
+[1.004911] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostname\n'}
+[1.066321] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostname - found\n'}
+[1.066637] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_ntop\n'}
+[1.101308] (-) TimerEvent: {}
+[1.130099] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_ntop - found\n'}
+[1.130397] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_pton\n'}
+[1.195105] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_pton - found\n'}
+[1.195476] (cyclonedds) StdoutLine: {'line': b'-- Looking for getaddrinfo\n'}
+[1.201476] (-) TimerEvent: {}
+[1.262286] (cyclonedds) StdoutLine: {'line': b'-- Looking for getaddrinfo - found\n'}
+[1.262600] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostbyname_r\n'}
+[1.301602] (-) TimerEvent: {}
+[1.325687] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostbyname_r - found\n'}
+[1.325858] (cyclonedds) StdoutLine: {'line': b'-- Check size of struct sockaddr_in6\n'}
+[1.390362] (cyclonedds) StdoutLine: {'line': b'-- Check size of struct sockaddr_in6 - done\n'}
+[1.394197] (cyclonedds) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.401762] (-) TimerEvent: {}
+[1.457358] (cyclonedds) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.457751] (cyclonedds) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.502638] (-) TimerEvent: {}
+[1.524423] (cyclonedds) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.526562] (cyclonedds) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.526665] (cyclonedds) StdoutLine: {'line': b'-- Looking for clock_gettime in c\n'}
+[1.586227] (cyclonedds) StdoutLine: {'line': b'-- Looking for clock_gettime in c - found\n'}
+[1.602774] (-) TimerEvent: {}
+[1.702957] (-) TimerEvent: {}
+[1.803262] (-) TimerEvent: {}
+[1.903567] (-) TimerEvent: {}
+[1.903805] (cyclonedds) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.984074] (cyclonedds) StdoutLine: {'line': b'-- Generating done\n'}
+[1.995611] (cyclonedds) StdoutLine: {'line': b'-- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds\n'}
+[1.999156] (cyclonedds) CommandEnded: {'returncode': 0}
+[1.999811] (cyclonedds) JobProgress: {'identifier': 'cyclonedds', 'progress': 'build'}
+[2.000407] (cyclonedds) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds', '--', '-j8', '-l8'], 'cwd': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/whale'), ('ANTHROPIC_MODEL', 'glm-5.1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'whale'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.118'), ('SHLVL', '0'), ('HOME', '/home/whale'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9985406e-1.11-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'glm-5-turbo'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', '1'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1174'), ('SYSTEMD_EXEC_PID', '1367'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11355'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'whale'), ('JOURNAL_STREAM', '8:21218'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'whale'), ('ANTHROPIC_BASE_URL', 'https://open.bigmodel.cn/api/anthropic'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'glm-5.1'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/usr/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.opencode/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.local/share/pnpm:/home/whale/.opencode/bin:/home/whale/.cargo/bin:/home/whale/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/whale-virtual-machine:@/tmp/.ICE-unix/1334,unix/whale-virtual-machine:/tmp/.ICE-unix/1334'), ('INVOCATION_ID', '3067fd80174f4392a04303f1f8ae33f2'), ('PAPERSIZE', 'a4'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'glm-4.7'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FJY7N3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', '6a15af9bdabe44dab7ac6744c4bd7ab5.yVo3sG13Xxow9dqb'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VIRTUAL_ENV', '/usr'), ('ANTHROPIC_REASONING_MODEL', 'glm-5.1'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/whale/.config/Code/CachedData/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/whale/.vscode/extensions/anthropic.claude-code-2.1.118-linux-x64/resources/native-binary/claude'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PNPM_HOME', '/home/whale/.local/share/pnpm'), ('VSCODE_PID', '11355')]), 'shell': False}
+[2.003754] (-) TimerEvent: {}
+[2.044543] (cyclonedds) StdoutLine: {'line': b'[  1%] Generating src/md5.c\n'}
+[2.044676] (cyclonedds) StdoutLine: {'line': b'[  2%] Generating include/idl/attributes.h\n'}
+[2.044713] (cyclonedds) StdoutLine: {'line': b'[  2%] Generating include/idl/endian.h\n'}
+[2.052537] (cyclonedds) StdoutLine: {'line': b'[  2%] Built target _confgen\n'}
+[2.052978] (cyclonedds) StdoutLine: {'line': b'[  2%] Generating include/idl/md5.h\n'}
+[2.054823] (cyclonedds) StdoutLine: {'line': b'[  2%] Generating include/idl/misc.h\n'}
+[2.060255] (cyclonedds) StdoutLine: {'line': b'[  4%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/directive.c.o\n'}
+[2.060379] (cyclonedds) StdoutLine: {'line': b'[  4%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/atomics.c.o\n'}
+[2.063445] (cyclonedds) StdoutLine: {'line': b'[  4%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/avl.c.o\n'}
+[2.063620] (cyclonedds) StdoutLine: {'line': b'[  4%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/eval.c.o\n'}
+[2.082023] (cyclonedds) StdoutLine: {'line': b'[  4%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/bswap.c.o\n'}
+[2.083406] (cyclonedds) StdoutLine: {'line': b'[  5%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/expand.c.o\n'}
+[2.104961] (-) TimerEvent: {}
+[2.115063] (cyclonedds) StdoutLine: {'line': b'[  5%] Building C object src/idl/CMakeFiles/idl.dir/src/symbol.c.o\n'}
+[2.122741] (cyclonedds) StdoutLine: {'line': b'[  5%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_eth.c.o\n'}
+[2.145269] (cyclonedds) StdoutLine: {'line': b'[  5%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/main.c.o\n'}
+[2.186290] (cyclonedds) StdoutLine: {'line': b'[  6%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ssl.c.o\n'}
+[2.203934] (cyclonedds) StdoutLine: {'line': b'[  7%] Building C object src/idl/CMakeFiles/idl.dir/src/directive.c.o\n'}
+[2.205460] (-) TimerEvent: {}
+[2.228104] (cyclonedds) StdoutLine: {'line': b'[  7%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/mbchar.c.o\n'}
+[2.301278] (cyclonedds) StdoutLine: {'line': b'[  8%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/support.c.o\n'}
+[2.305550] (-) TimerEvent: {}
+[2.356716] (cyclonedds) StdoutLine: {'line': b'[  8%] Building C object src/idl/CMakeFiles/idl.dir/src/expression.c.o\n'}
+[2.374547] (cyclonedds) StdoutLine: {'line': b'[  8%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tcp.c.o\n'}
+[2.374671] (cyclonedds) StdoutLine: {'line': b'[  8%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/system.c.o\n'}
+[2.386759] (cyclonedds) StdoutLine: {'line': b'[  8%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tran.c.o\n'}
+[2.390117] (cyclonedds) StdoutLine: {'line': b'[  8%] Building C object src/idl/CMakeFiles/idl.dir/src/file.c.o\n'}
+[2.407486] (-) TimerEvent: {}
+[2.426709] (cyclonedds) StdoutLine: {'line': b'[  9%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/io.c.o\n'}
+[2.495477] (cyclonedds) StdoutLine: {'line': b'[  9%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/log.c.o\n'}
+[2.507572] (-) TimerEvent: {}
+[2.547441] (cyclonedds) StdoutLine: {'line': b'[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_raweth.c.o\n'}
+[2.547624] (cyclonedds) StdoutLine: {'line': b'[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_udp.c.o\n'}
+[2.610262] (-) TimerEvent: {}
+[2.643540] (cyclonedds) StdoutLine: {'line': b'[ 11%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/retcode.c.o\n'}
+[2.667051] (cyclonedds) StdoutLine: {'line': b'[ 12%] Building C object src/idl/CMakeFiles/idl.dir/src/processor.c.o\n'}
+[2.693086] (cyclonedds) StdoutLine: {'line': b'[ 12%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/strtod.c.o\n'}
+[2.695919] (cyclonedds) StdoutLine: {'line': b'[ 12%] Building C object src/idl/CMakeFiles/idl.dir/src/scanner.c.o\n'}
+[2.710535] (-) TimerEvent: {}
+[2.718194] (cyclonedds) StdoutLine: {'line': b'[ 12%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/strtol.c.o\n'}
+[2.730144] (cyclonedds) StdoutLine: {'line': b'[ 13%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/mh3.c.o\n'}
+[2.762125] (cyclonedds) StdoutLine: {'line': b'[ 13%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/environ.c.o\n'}
+[2.775283] (cyclonedds) StdoutLine: {'line': b'[ 14%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/expand_vars.c.o\n'}
+[2.781523] (cyclonedds) StdoutLine: {'line': b'[ 15%] Building C object src/idl/CMakeFiles/idl.dir/src/string.c.o\n'}
+[2.784164] (cyclonedds) StdoutLine: {'line': b'[ 16%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_vnet.c.o\n'}
+[2.797275] (cyclonedds) StdoutLine: {'line': b'[ 16%] Building C object src/idl/CMakeFiles/idl.dir/src/annotation.c.o\n'}
+[2.812280] (-) TimerEvent: {}
+[2.813447] (cyclonedds) StdoutLine: {'line': b'[ 16%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ipaddr.c.o\n'}
+[2.815229] (cyclonedds) StdoutLine: {'line': b'[ 17%] Linking C static library ../../../lib/libidlpp.a\n'}
+[2.817284] (cyclonedds) StdoutLine: {'line': b'[ 17%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_mcgroup.c.o\n'}
+[2.869351] (cyclonedds) StdoutLine: {'line': b'[ 17%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/fibheap.c.o\n'}
+[2.877219] (cyclonedds) StdoutLine: {'line': b'[ 17%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/hopscotch.c.o\n'}
+[2.912462] (-) TimerEvent: {}
+[2.930473] (cyclonedds) StdoutLine: {'line': b'[ 18%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/circlist.c.o\n'}
+[2.941281] (cyclonedds) StdoutLine: {'line': b'[ 18%] Building C object src/idl/CMakeFiles/idl.dir/src/scope.c.o\n'}
+[2.941416] (cyclonedds) StdoutLine: {'line': b'[ 18%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/threads.c.o\n'}
+[2.951021] (cyclonedds) StdoutLine: {'line': b'[ 19%] Building C object src/idl/CMakeFiles/idl.dir/src/tree.c.o\n'}
+[2.954861] (cyclonedds) StdoutLine: {'line': b'[ 20%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_util.c.o\n'}
+[2.983438] (cyclonedds) StdoutLine: {'line': b'[ 20%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/string.c.o\n'}
+[2.983595] (cyclonedds) StdoutLine: {'line': b'[ 20%] Building C object src/idl/CMakeFiles/idl.dir/src/visit.c.o\n'}
+[2.997603] (cyclonedds) StdoutLine: {'line': b'[ 21%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets.c.o\n'}
+[3.012925] (-) TimerEvent: {}
+[3.064053] (cyclonedds) StdoutLine: {'line': b'[ 21%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/md5.c.o\n'}
+[3.070225] (cyclonedds) StdoutLine: {'line': b'[ 22%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/xmlparser.c.o\n'}
+[3.070503] (cyclonedds) StdoutLine: {'line': b'[ 22%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_omg.c.o\n'}
+[3.080407] (cyclonedds) StdoutLine: {'line': b'[ 22%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/ifaddrs.c.o\n'}
+[3.099376] (cyclonedds) StdoutLine: {'line': b'[ 22%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/cdtors.c.o\n'}
+[3.113032] (-) TimerEvent: {}
+[3.128659] (cyclonedds) StdoutLine: {'line': b'[ 22%] Building C object src/idl/CMakeFiles/idl.dir/src/print.c.o\n'}
+[3.162450] (cyclonedds) StdoutLine: {'line': b'[ 22%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_portmapping.c.o\n'}
+[3.164456] (cyclonedds) StdoutLine: {'line': b'[ 23%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_handshake.c.o\n'}
+[3.172668] (cyclonedds) StdoutLine: {'line': b'[ 24%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/random.c.o\n'}
+[3.183830] (cyclonedds) StdoutLine: {'line': b'[ 24%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata.c.o\n'}
+[3.212528] (cyclonedds) StdoutLine: {'line': b'[ 24%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/time.c.o\n'}
+[3.213353] (-) TimerEvent: {}
+[3.267018] (cyclonedds) StdoutLine: {'line': b'[ 25%] Building C object src/idl/CMakeFiles/idl.dir/src/keylist.c.o\n'}
+[3.277230] (cyclonedds) StdoutLine: {'line': b'[ 25%] Building C object src/idl/CMakeFiles/idl.dir/src/hashid.c.o\n'}
+[3.286515] (cyclonedds) StdoutLine: {'line': b'[ 26%] Building C object src/idl/CMakeFiles/idl.dir/src/parser.c.o\n'}
+[3.310853] (cyclonedds) StdoutLine: {'line': b'[ 27%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/ifaddrs/posix/ifaddrs.c.o\n'}
+[3.313452] (-) TimerEvent: {}
+[3.317183] (cyclonedds) StdoutLine: {'line': b'[ 27%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets/posix/socket.c.o\n'}
+[3.386985] (cyclonedds) StdoutLine: {'line': b'[ 27%] Building C object src/idl/CMakeFiles/idl.dir/src/md5.c.o\n'}
+[3.390963] (cyclonedds) StdoutLine: {'line': b'[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_default.c.o\n'}
+[3.413564] (-) TimerEvent: {}
+[3.438508] (cyclonedds) StdoutLine: {'line': b'[ 28%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets/posix/gethostname.c.o\n'}
+[3.469719] (cyclonedds) StdoutLine: {'line': b'[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_pserop.c.o\n'}
+[3.493493] (cyclonedds) StdoutLine: {'line': b'[ 29%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/heap/posix/heap.c.o\n'}
+[3.499323] (cyclonedds) StdoutLine: {'line': b'[ 29%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/dynlib/posix/dynlib.c.o\n'}
+[3.513670] (-) TimerEvent: {}
+[3.545998] (cyclonedds) StdoutLine: {'line': b'[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_plist.c.o\n'}
+[3.569347] (cyclonedds) StdoutLine: {'line': b'[ 29%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/environ/posix/environ.c.o\n'}
+[3.594470] (cyclonedds) StdoutLine: {'line': b'[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype.c.o\n'}
+[3.604638] (cyclonedds) StdoutLine: {'line': b'[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_default.c.o\n'}
+[3.604801] (cyclonedds) StdoutLine: {'line': b'[ 31%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/filesystem/posix/filesystem.c.o\n'}
+[3.613777] (-) TimerEvent: {}
+[3.636323] (cyclonedds) StdoutLine: {'line': b'[ 31%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/process/posix/process.c.o\n'}
+[3.653858] (cyclonedds) StdoutLine: {'line': b'[ 31%] Built target idlpp\n'}
+[3.663412] (cyclonedds) StdoutLine: {'line': b'[ 32%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/random/posix/random.c.o\n'}
+[3.672761] (cyclonedds) StdoutLine: {'line': b'[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_pserop.c.o\n'}
+[3.672885] (cyclonedds) StdoutLine: {'line': b'[ 33%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sync/posix/sync.c.o\n'}
+[3.692287] (cyclonedds) StdoutLine: {'line': b'[ 33%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/threads/posix/threads.c.o\n'}
+[3.696436] (cyclonedds) StdoutLine: {'line': b'[ 33%] Linking C shared library ../../lib/libcycloneddsidl.so\n'}
+[3.696568] (cyclonedds) StdoutLine: {'line': b'[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_plist.c.o\n'}
+[3.713893] (-) TimerEvent: {}
+[3.754474] (cyclonedds) StdoutLine: {'line': b'[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertopic.c.o\n'}
+[3.770309] (cyclonedds) StdoutLine: {'line': b'[ 33%] Built target idl\n'}
+[3.782532] (cyclonedds) StdoutLine: {'line': b'[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_statistics.c.o\n'}
+[3.783188] (cyclonedds) StdoutLine: {'line': b'[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_iid.c.o\n'}
+[3.787288] (cyclonedds) StdoutLine: {'line': b'[ 35%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/netstat/linux/netstat.c.o\n'}
+[3.797633] (cyclonedds) StdoutLine: {'line': b'[ 35%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/time/posix/time.c.o\n'}
+[3.804316] (cyclonedds) StdoutLine: {'line': b'[ 36%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/rusage/posix/rusage.c.o\n'}
+[3.813989] (-) TimerEvent: {}
+[3.824065] (cyclonedds) StdoutLine: {'line': b'[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tkmap.c.o\n'}
+[3.831276] (cyclonedds) StdoutLine: {'line': b'[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_vendor.c.o\n'}
+[3.840508] (cyclonedds) StdoutLine: {'line': b'[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_threadmon.c.o\n'}
+[3.868451] (cyclonedds) StdoutLine: {'line': b'[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_pmd.c.o\n'}
+[3.869631] (cyclonedds) StdoutLine: {'line': b'[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_rhc.c.o\n'}
+[3.875431] (cyclonedds) StdoutLine: {'line': b'[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity_index.c.o\n'}
+[3.886147] (cyclonedds) StdoutLine: {'line': b'[ 38%] Linking C static library ../../lib/libddsrt-internal.a\n'}
+[3.899595] (cyclonedds) StdoutLine: {'line': b'[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_deadline.c.o\n'}
+[3.909405] (cyclonedds) StdoutLine: {'line': b'[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_deliver_locally.c.o\n'}
+[3.912663] (cyclonedds) StdoutLine: {'line': b'[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_plist.c.o\n'}
+[3.915014] (-) TimerEvent: {}
+[3.924749] (cyclonedds) StdoutLine: {'line': b'[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_cdrstream.c.o\n'}
+[3.970334] (cyclonedds) StdoutLine: {'line': b'[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_config.c.o\n'}
+[3.970492] (cyclonedds) StdoutLine: {'line': b'[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_time.c.o\n'}
+[4.007140] (cyclonedds) StdoutLine: {'line': b'[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ownip.c.o\n'}
+[4.013941] (cyclonedds) StdoutLine: {'line': b'[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_acknack.c.o\n'}
+[4.015108] (-) TimerEvent: {}
+[4.016485] (cyclonedds) StdoutLine: {'line': b'[ 41%] Built target ddsrt-internal\n'}
+[4.025585] (cyclonedds) StdoutLine: {'line': b'[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_list_genptr.c.o\n'}
+[4.037224] (cyclonedds) StdoutLine: {'line': b'[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_wraddrset.c.o\n'}
+[4.084439] (cyclonedds) StdoutLine: {'line': b'[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typelib.c.o\n'}
+[4.110933] (cyclonedds) StdoutLine: {'line': b'[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity.c.o\n'}
+[4.115227] (-) TimerEvent: {}
+[4.212742] (cyclonedds) StdoutLine: {'line': b'[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity_match.c.o\n'}
+[4.215360] (-) TimerEvent: {}
+[4.238868] (cyclonedds) StdoutLine: {'line': b'[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_participant.c.o\n'}
+[4.266032] (cyclonedds) StdoutLine: {'line': b'[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_topic.c.o\n'}
+[4.266934] (cyclonedds) StdoutLine: {'line': b'[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_proxy_participant.c.o\n'}
+[4.315457] (-) TimerEvent: {}
+[4.416268] (-) TimerEvent: {}
+[4.509486] (cyclonedds) StdoutLine: {'line': b'[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_endpoint.c.o\n'}
+[4.516567] (-) TimerEvent: {}
+[4.572726] (cyclonedds) StdoutLine: {'line': b'[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_proxy_endpoint.c.o\n'}
+[4.595249] (cyclonedds) StdoutLine: {'line': b'[ 46%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_addrset.c.o\n'}
+[4.613265] (cyclonedds) StdoutLine: {'line': b'[ 46%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_bitset_inlines.c.o\n'}
+[4.616669] (-) TimerEvent: {}
+[4.666501] (cyclonedds) StdoutLine: {'line': b'[ 46%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_bswap.c.o\n'}
+[4.674300] (cyclonedds) StdoutLine: {'line': b'[ 47%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_ddsi_discovery.c.o\n'}
+[4.716775] (-) TimerEvent: {}
+[4.784750] (cyclonedds) StdoutLine: {'line': b'[ 47%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_debmon.c.o\n'}
+[4.794494] (cyclonedds) StdoutLine: {'line': b'[ 48%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_gc.c.o\n'}
+[4.817186] (-) TimerEvent: {}
+[4.838759] (cyclonedds) StdoutLine: {'line': b'[ 48%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_lat_estim.c.o\n'}
+[4.843266] (cyclonedds) StdoutLine: {'line': b'[ 48%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_init.c.o\n'}
+[4.915292] (cyclonedds) StdoutLine: {'line': b'[ 49%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_lease.c.o\n'}
+[4.917340] (-) TimerEvent: {}
+[4.948788] (cyclonedds) StdoutLine: {'line': b'[ 49%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_misc.c.o\n'}
+[4.970267] (cyclonedds) StdoutLine: {'line': b'[ 50%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_pcap.c.o\n'}
+[5.013693] (cyclonedds) StdoutLine: {'line': b'[ 50%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_qosmatch.c.o\n'}
+[5.017827] (-) TimerEvent: {}
+[5.041649] (cyclonedds) StdoutLine: {'line': b'[ 50%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_radmin.c.o\n'}
+[5.042834] (cyclonedds) StdoutLine: {'line': b'[ 51%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_receive.c.o\n'}
+[5.060413] (cyclonedds) StdoutLine: {'line': b'[ 51%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_sockwaitset.c.o\n'}
+[5.074371] (cyclonedds) StdoutLine: {'line': b'[ 51%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_thread.c.o\n'}
+[5.117996] (-) TimerEvent: {}
+[5.152565] (cyclonedds) StdoutLine: {'line': b'[ 52%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_transmit.c.o\n'}
+[5.160592] (cyclonedds) StdoutLine: {'line': b'[ 52%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_inverse_uint32_set.c.o\n'}
+[5.194386] (cyclonedds) StdoutLine: {'line': b'[ 53%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_whc.c.o\n'}
+[5.218120] (-) TimerEvent: {}
+[5.233584] (cyclonedds) StdoutLine: {'line': b'[ 53%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_xevent.c.o\n'}
+[5.266362] (cyclonedds) StdoutLine: {'line': b'[ 53%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_xmsg.c.o\n'}
+[5.270905] (cyclonedds) StdoutLine: {'line': b'[ 54%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_freelist.c.o\n'}
+[5.318213] (-) TimerEvent: {}
+[5.354670] (cyclonedds) StdoutLine: {'line': b'[ 54%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/sysdeps.c.o\n'}
+[5.363493] (cyclonedds) StdoutLine: {'line': b'[ 55%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_lifespan.c.o\n'}
+[5.418266] (-) TimerEvent: {}
+[5.428158] (cyclonedds) StdoutLine: {'line': b'[ 55%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typeinfo.c.o\n'}
+[5.466580] (cyclonedds) StdoutLine: {'line': b'[ 56%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typemap.c.o\n'}
+[5.468035] (cyclonedds) StdoutLine: {'line': b'[ 56%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typelookup.c.o\n'}
+[5.480167] (cyclonedds) StdoutLine: {'line': b'[ 56%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typelookup.c.o\n'}
+[5.497291] (cyclonedds) StdoutLine: {'line': b'[ 56%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typewrap.c.o\n'}
+[5.497782] (cyclonedds) StdoutLine: {'line': b'[ 57%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typebuilder.c.o\n'}
+[5.518394] (-) TimerEvent: {}
+[5.528408] (cyclonedds) StdoutLine: {'line': b'[ 57%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_msg.c.o\n'}
+[5.608956] (cyclonedds) StdoutLine: {'line': b'[ 58%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_exchange.c.o\n'}
+[5.618742] (cyclonedds) StdoutLine: {'line': b'[ 58%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/defconfig.c.o\n'}
+[5.618877] (-) TimerEvent: {}
+[5.628612] (cyclonedds) StdoutLine: {'line': b'[ 58%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_alloc.c.o\n'}
+[5.661696] (cyclonedds) StdoutLine: {'line': b'[ 59%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_builtin.c.o\n'}
+[5.697632] (cyclonedds) StdoutLine: {'line': b'[ 59%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_coherent.c.o\n'}
+[5.710280] (cyclonedds) StdoutLine: {'line': b'[ 60%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_participant.c.o\n'}
+[5.719004] (-) TimerEvent: {}
+[5.753991] (cyclonedds) StdoutLine: {'line': b'[ 60%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_reader.c.o\n'}
+[5.757504] (cyclonedds) StdoutLine: {'line': b'[ 60%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_writer.c.o\n'}
+[5.777849] (cyclonedds) StdoutLine: {'line': b'[ 61%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_init.c.o\n'}
+[5.807880] (cyclonedds) StdoutLine: {'line': b'[ 61%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_publisher.c.o\n'}
+[5.819121] (-) TimerEvent: {}
+[5.830786] (cyclonedds) StdoutLine: {'line': b'[ 61%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_rhc.c.o\n'}
+[5.895667] (cyclonedds) StdoutLine: {'line': b'[ 62%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_rhc_default.c.o\n'}
+[5.900067] (cyclonedds) StdoutLine: {'line': b'[ 62%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_domain.c.o\n'}
+[5.913539] (cyclonedds) StdoutLine: {'line': b'[ 63%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_instance.c.o\n'}
+[5.919291] (-) TimerEvent: {}
+[5.922906] (cyclonedds) StdoutLine: {'line': b'[ 63%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_qos.c.o\n'}
+[5.977064] (cyclonedds) StdoutLine: {'line': b'[ 63%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_handles.c.o\n'}
+[5.996504] (cyclonedds) StdoutLine: {'line': b'[ 64%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_entity.c.o\n'}
+[6.019377] (-) TimerEvent: {}
+[6.061784] (cyclonedds) StdoutLine: {'line': b'[ 64%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_matched.c.o\n'}
+[6.082501] (cyclonedds) StdoutLine: {'line': b'[ 65%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_querycond.c.o\n'}
+[6.095671] (cyclonedds) StdoutLine: {'line': b'[ 65%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_listener.c.o\n'}
+[6.101079] (cyclonedds) StdoutLine: {'line': b'[ 65%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_topic.c.o\n'}
+[6.119519] (-) TimerEvent: {}
+[6.203055] (cyclonedds) StdoutLine: {'line': b'[ 66%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_read.c.o\n'}
+[6.217077] (cyclonedds) StdoutLine: {'line': b'[ 66%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_waitset.c.o\n'}
+[6.219628] (-) TimerEvent: {}
+[6.288425] (cyclonedds) StdoutLine: {'line': b'[ 67%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_guardcond.c.o\n'}
+[6.292335] (cyclonedds) StdoutLine: {'line': b'[ 67%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_readcond.c.o\n'}
+[6.317313] (cyclonedds) StdoutLine: {'line': b'[ 67%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_statistics.c.o\n'}
+[6.319725] (-) TimerEvent: {}
+[6.323450] (cyclonedds) StdoutLine: {'line': b'[ 68%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_subscriber.c.o\n'}
+[6.378387] (cyclonedds) StdoutLine: {'line': b'[ 68%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_whc.c.o\n'}
+[6.379027] (cyclonedds) StdoutLine: {'line': b'[ 69%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_whc_builtintopic.c.o\n'}
+[6.379190] (cyclonedds) StdoutLine: {'line': b'[ 69%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_write.c.o\n'}
+[6.386347] (cyclonedds) StdoutLine: {'line': b'[ 69%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_serdata_builtintopic.c.o\n'}
+[6.396992] (cyclonedds) StdoutLine: {'line': b'[ 70%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_sertype_builtintopic.c.o\n'}
+[6.419835] (-) TimerEvent: {}
+[6.439122] (cyclonedds) StdoutLine: {'line': b'[ 70%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_loan.c.o\n'}
+[6.439585] (cyclonedds) StdoutLine: {'line': b'[ 70%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_data_allocator.c.o\n'}
+[6.495455] (cyclonedds) StdoutLine: {'line': b'[ 71%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_serialize.c.o\n'}
+[6.500857] (cyclonedds) StdoutLine: {'line': b'[ 71%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_utils.c.o\n'}
+[6.504544] (cyclonedds) StdoutLine: {'line': b'[ 72%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/shared_secret.c.o\n'}
+[6.507725] (cyclonedds) StdoutLine: {'line': b'[ 72%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_plugins.c.o\n'}
+[6.519932] (-) TimerEvent: {}
+[6.525527] (cyclonedds) StdoutLine: {'line': b'[ 72%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_fsm.c.o\n'}
+[6.536785] (cyclonedds) StdoutLine: {'line': b'[ 73%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_timed_cb.c.o\n'}
+[6.546768] (cyclonedds) StdoutLine: {'line': b'[ 73%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/atomics.c.o\n'}
+[6.584078] (cyclonedds) StdoutLine: {'line': b'[ 73%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/avl.c.o\n'}
+[6.620082] (-) TimerEvent: {}
+[6.624389] (cyclonedds) StdoutLine: {'line': b'[ 74%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/bswap.c.o\n'}
+[6.644845] (cyclonedds) StdoutLine: {'line': b'[ 74%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/io.c.o\n'}
+[6.653856] (cyclonedds) StdoutLine: {'line': b'[ 75%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/log.c.o\n'}
+[6.666719] (cyclonedds) StdoutLine: {'line': b'[ 75%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/strtod.c.o\n'}
+[6.670652] (cyclonedds) StdoutLine: {'line': b'[ 75%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/retcode.c.o\n'}
+[6.677595] (cyclonedds) StdoutLine: {'line': b'[ 76%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/strtol.c.o\n'}
+[6.679263] (cyclonedds) StdoutLine: {'line': b'[ 76%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/mh3.c.o\n'}
+[6.709633] (cyclonedds) StdoutLine: {'line': b'[ 77%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/expand_vars.c.o\n'}
+[6.710326] (cyclonedds) StdoutLine: {'line': b'[ 77%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/environ.c.o\n'}
+[6.720176] (-) TimerEvent: {}
+[6.722176] (cyclonedds) StdoutLine: {'line': b'[ 77%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/fibheap.c.o\n'}
+[6.738444] (cyclonedds) StdoutLine: {'line': b'[ 78%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/hopscotch.c.o\n'}
+[6.752559] (cyclonedds) StdoutLine: {'line': b'[ 78%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/circlist.c.o\n'}
+[6.772479] (cyclonedds) StdoutLine: {'line': b'[ 78%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/threads.c.o\n'}
+[6.781264] (cyclonedds) StdoutLine: {'line': b'[ 79%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/string.c.o\n'}
+[6.797624] (cyclonedds) StdoutLine: {'line': b'[ 80%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/md5.c.o\n'}
+[6.797757] (cyclonedds) StdoutLine: {'line': b'[ 80%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/xmlparser.c.o\n'}
+[6.799552] (cyclonedds) StdoutLine: {'line': b'[ 80%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets.c.o\n'}
+[6.806594] (cyclonedds) StdoutLine: {'line': b'[ 80%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/ifaddrs.c.o\n'}
+[6.820271] (-) TimerEvent: {}
+[6.823085] (cyclonedds) StdoutLine: {'line': b'[ 81%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/cdtors.c.o\n'}
+[6.842799] (cyclonedds) StdoutLine: {'line': b'[ 81%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/random.c.o\n'}
+[6.851257] (cyclonedds) StdoutLine: {'line': b'[ 81%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/time.c.o\n'}
+[6.870105] (cyclonedds) StdoutLine: {'line': b'[ 82%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/ifaddrs/posix/ifaddrs.c.o\n'}
+[6.873958] (cyclonedds) StdoutLine: {'line': b'[ 82%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets/posix/socket.c.o\n'}
+[6.885598] (cyclonedds) StdoutLine: {'line': b'[ 83%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets/posix/gethostname.c.o\n'}
+[6.904453] (cyclonedds) StdoutLine: {'line': b'[ 83%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/dynlib/posix/dynlib.c.o\n'}
+[6.905995] (cyclonedds) StdoutLine: {'line': b'[ 83%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/heap/posix/heap.c.o\n'}
+[6.920375] (-) TimerEvent: {}
+[6.932297] (cyclonedds) StdoutLine: {'line': b'[ 84%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/environ/posix/environ.c.o\n'}
+[6.948068] (cyclonedds) StdoutLine: {'line': b'[ 84%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/filesystem/posix/filesystem.c.o\n'}
+[6.954105] (cyclonedds) StdoutLine: {'line': b'[ 85%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/process/posix/process.c.o\n'}
+[6.955680] (cyclonedds) StdoutLine: {'line': b'[ 85%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/random/posix/random.c.o\n'}
+[6.956337] (cyclonedds) StdoutLine: {'line': b'[ 85%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sync/posix/sync.c.o\n'}
+[6.966283] (cyclonedds) StdoutLine: {'line': b'[ 86%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/threads/posix/threads.c.o\n'}
+[6.968494] (cyclonedds) StdoutLine: {'line': b'[ 86%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/netstat/linux/netstat.c.o\n'}
+[6.983295] (cyclonedds) StdoutLine: {'line': b'[ 86%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/time/posix/time.c.o\n'}
+[6.993366] (cyclonedds) StdoutLine: {'line': b'[ 87%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/rusage/posix/rusage.c.o\n'}
+[7.020538] (-) TimerEvent: {}
+[7.057145] (cyclonedds) StdoutLine: {'line': b'[ 87%] Linking C shared library ../../lib/libddsc.so\n'}
+[7.120701] (-) TimerEvent: {}
+[7.220907] (-) TimerEvent: {}
+[7.222880] (cyclonedds) StdoutLine: {'line': b'[ 87%] Built target ddsc\n'}
+[7.259201] (cyclonedds) StdoutLine: {'line': b'[ 88%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/descriptor.c.o\n'}
+[7.259358] (cyclonedds) StdoutLine: {'line': b'[ 88%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/idlc.c.o\n'}
+[7.259403] (cyclonedds) StdoutLine: {'line': b'[ 89%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_cipher.c.o\n'}
+[7.259438] (cyclonedds) StdoutLine: {'line': b'[ 89%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/generator.c.o\n'}
+[7.264566] (cyclonedds) StdoutLine: {'line': b'[ 89%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/plugin.c.o\n'}
+[7.264732] (cyclonedds) StdoutLine: {'line': b'[ 89%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_objects.c.o\n'}
+[7.269522] (cyclonedds) StdoutLine: {'line': b'[ 90%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/options.c.o\n'}
+[7.270560] (cyclonedds) StdoutLine: {'line': b'[ 90%] Building C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/src/authentication.c.o\n'}
+[7.320995] (-) TimerEvent: {}
+[7.336533] (cyclonedds) StdoutLine: {'line': b'[ 91%] Building C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/src/auth_utils.c.o\n'}
+[7.395765] (cyclonedds) StdoutLine: {'line': b'[ 91%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_parser.c.o\n'}
+[7.405476] (cyclonedds) StdoutLine: {'line': b'[ 92%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/types.c.o\n'}
+[7.419887] (cyclonedds) StdoutLine: {'line': b'[ 92%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_key_exchange.c.o\n'}
+[7.422253] (-) TimerEvent: {}
+[7.432016] (cyclonedds) StdoutLine: {'line': b'[ 93%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_key_factory.c.o\n'}
+[7.437560] (cyclonedds) StdoutLine: {'line': b'[ 93%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/descriptor_type_meta.c.o\n'}
+[7.525341] (-) TimerEvent: {}
+[7.610535] (cyclonedds) StdoutLine: {'line': b'[ 94%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_utils.c.o\n'}
+[7.625084] (cyclonedds) StdoutLine: {'line': b'[ 94%] Building C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/__/__/openssl/src/openssl_support.c.o\n'}
+[7.626010] (-) TimerEvent: {}
+[7.634382] (cyclonedds) StdoutLine: {'line': b'[ 94%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control.c.o\n'}
+[7.667237] (cyclonedds) StdoutLine: {'line': b'[ 94%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/__/__/openssl/src/openssl_support.c.o\n'}
+[7.726110] (-) TimerEvent: {}
+[7.751590] (cyclonedds) StdoutLine: {'line': b'[ 94%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_objects.c.o\n'}
+[7.768347] (cyclonedds) StdoutLine: {'line': b'[ 94%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_transform.c.o\n'}
+[7.780641] (cyclonedds) StdoutLine: {'line': b'[ 95%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_utils.c.o\n'}
+[7.802322] (cyclonedds) StdoutLine: {'line': b'[ 95%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/cryptography.c.o\n'}
+[7.826219] (-) TimerEvent: {}
+[7.840815] (cyclonedds) StdoutLine: {'line': b'[ 95%] Linking C shared library ../../../../lib/libdds_security_auth.so\n'}
+[7.862601] (cyclonedds) StdoutLine: {'line': b'[ 95%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/__/__/openssl/src/openssl_support.c.o\n'}
+[7.870318] (cyclonedds) StdoutLine: {'line': b'[ 95%] Linking C executable ../../../bin/idlc\n'}
+[7.910533] (cyclonedds) StdoutLine: {'line': b'[ 95%] Built target dds_security_auth\n'}
+[7.926371] (-) TimerEvent: {}
+[7.939849] (cyclonedds) StdoutLine: {'line': b'[ 95%] Built target idlc\n'}
+[7.962582] (cyclonedds) StdoutLine: {'line': b'[ 95%] Generating ddsperf_types.c, ddsperf_types.h\n'}
+[7.987045] (cyclonedds) StdoutLine: {'line': b'[ 95%] Built target ddsperf_types_generate\n'}
+[8.007700] (cyclonedds) StdoutLine: {'line': b'[ 95%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/cputime.c.o\n'}
+[8.007836] (cyclonedds) StdoutLine: {'line': b'[ 95%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/async_listener.c.o\n'}
+[8.008945] (cyclonedds) StdoutLine: {'line': b'[ 96%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/ddsperf_types.c.o\n'}
+[8.013894] (cyclonedds) StdoutLine: {'line': b'[ 97%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/netload.c.o\n'}
+[8.014019] (cyclonedds) StdoutLine: {'line': b'[ 97%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/ddsperf.c.o\n'}
+[8.026476] (-) TimerEvent: {}
+[8.092284] (cyclonedds) StdoutLine: {'line': b'[ 98%] Linking C shared library ../../../../lib/libdds_security_ac.so\n'}
+[8.113937] (cyclonedds) StdoutLine: {'line': b'[ 99%] Linking C shared library ../../../../lib/libdds_security_crypto.so\n'}
+[8.126581] (-) TimerEvent: {}
+[8.150235] (cyclonedds) StdoutLine: {'line': b'[ 99%] Built target dds_security_ac\n'}
+[8.173164] (cyclonedds) StdoutLine: {'line': b'[ 99%] Built target dds_security_crypto\n'}
+[8.226698] (-) TimerEvent: {}
+[8.326872] (-) TimerEvent: {}
+[8.427163] (-) TimerEvent: {}
+[8.527776] (-) TimerEvent: {}
+[8.546408] (cyclonedds) StdoutLine: {'line': b'[ 99%] Linking C executable ../../../bin/ddsperf\n'}
+[8.597257] (cyclonedds) StdoutLine: {'line': b'[100%] Built target ddsperf\n'}
+[8.608116] (cyclonedds) CommandEnded: {'returncode': 0}
+[8.608687] (cyclonedds) JobProgress: {'identifier': 'cyclonedds', 'progress': 'install'}
+[8.618172] (cyclonedds) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds'], 'cwd': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/whale'), ('ANTHROPIC_MODEL', 'glm-5.1'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'whale'), ('CLAUDE_CODE_ENTRYPOINT', 'claude-vscode'), ('LC_TIME', 'zh_CN.UTF-8'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/whale/.config/Code/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('GIT_EDITOR', 'true'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('CLAUDE_AGENT_SDK_VERSION', '0.2.118'), ('SHLVL', '0'), ('HOME', '/home/whale'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-9985406e-1.11-main.sock'), ('ANTHROPIC_DEFAULT_SONNET_MODEL', 'glm-5-turbo'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL', '1'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1174'), ('SYSTEMD_EXEC_PID', '1367'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '11355'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'whale'), ('JOURNAL_STREAM', '8:21218'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('APPLICATIONINSIGHTS_CONFIGURATION_CONTENT', '{}'), ('USERNAME', 'whale'), ('ANTHROPIC_BASE_URL', 'https://open.bigmodel.cn/api/anthropic'), ('OTEL_EXPORTER_OTLP_METRICS_TEMPORALITY_PREFERENCE', 'delta'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ANTHROPIC_DEFAULT_OPUS_MODEL', 'glm-5.1'), ('MCP_CONNECTION_NONBLOCKING', 'true'), ('PATH', '/usr/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.opencode/bin:/home/whale/.local/bin:/home/whale/klee-install/bin:/home/whale/llvm-project/build/bin:/home/whale/.local/share/pnpm:/home/whale/.opencode/bin:/home/whale/.cargo/bin:/home/whale/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/whale-virtual-machine:@/tmp/.ICE-unix/1334,unix/whale-virtual-machine:/tmp/.ICE-unix/1334'), ('INVOCATION_ID', '3067fd80174f4392a04303f1f8ae33f2'), ('PAPERSIZE', 'a4'), ('COREPACK_ENABLE_AUTO_PIN', '0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('NoDefaultCurrentDirectoryInExePath', '1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('ANTHROPIC_DEFAULT_HAIKU_MODEL', 'glm-4.7'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.FJY7N3'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('ANTHROPIC_AUTH_TOKEN', '6a15af9bdabe44dab7ac6744c4bd7ab5.yVo3sG13Xxow9dqb'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING', 'true'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CLAUDECODE', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VIRTUAL_ENV', '/usr'), ('ANTHROPIC_REASONING_MODEL', 'glm-5.1'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/cyclonedds'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/whale/.config/Code/CachedData/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409'), ('CLUTTER_IM_MODULE', 'xim'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('CLAUDE_CODE_EXECPATH', '/home/whale/.vscode/extensions/anthropic.claude-code-2.1.118-linux-x64/resources/native-binary/claude'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PNPM_HOME', '/home/whale/.local/share/pnpm'), ('VSCODE_PID', '11355')]), 'shell': False}
+[8.624617] (cyclonedds) StdoutLine: {'line': b'-- Install configuration: "RelWithDebInfo"\n'}
+[8.624958] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSConfig.cmake\n'}
+[8.625094] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSConfigVersion.cmake\n'}
+[8.625134] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSTargets.cmake\n'}
+[8.625371] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSTargets-relwithdebinfo.cmake\n'}
+[8.625467] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/pkgconfig/CycloneDDS.pc\n'}
+[8.625790] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idlc\n'}
+[8.625903] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idlc/generator.h\n'}
+[8.626194] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idlc/options.h\n'}
+[8.626295] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/bin/idlc\n'}
+[8.627113] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/bin/idlc" to "$ORIGIN/../lib"\n'}
+[8.627181] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/idlc/Generate.cmake\n'}
+[8.627341] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/bin/ddsperf\n'}
+[8.628013] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/bin/ddsperf" to "$ORIGIN/../lib"\n'}
+[8.628286] (-) TimerEvent: {}
+[8.628343] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include\n'}
+[8.628446] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[8.628529] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt\n'}
+[8.628593] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/ifaddrs.h\n'}
+[8.628630] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/arch.h\n'}
+[8.628681] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/heap.h\n'}
+[8.629094] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types.h\n'}
+[8.629348] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/iovec.h\n'}
+[8.629446] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics.h\n'}
+[8.629483] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/strtol.h\n'}
+[8.629515] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets.h\n'}
+[8.629566] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/static_assert.h\n'}
+[8.629842] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/countargs.h\n'}
+[8.629892] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/io.h\n'}
+[8.629931] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/time.h\n'}
+[8.629990] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/align.h\n'}
+[8.630027] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/misc.h\n'}
+[8.630062] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/mh3.h\n'}
+[8.630426] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/attributes.h\n'}
+[8.630505] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sched.h\n'}
+[8.630539] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads\n'}
+[8.630571] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads/freertos.h\n'}
+[8.630607] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads/posix.h\n'}
+[8.630637] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads/windows.h\n'}
+[8.630670] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/retcode.h\n'}
+[8.630703] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/xmlparser.h\n'}
+[8.630736] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync\n'}
+[8.630766] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync/freertos.h\n'}
+[8.630795] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync/posix.h\n'}
+[8.630825] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync/windows.h\n'}
+[8.631053] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/dynlib.h\n'}
+[8.631252] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/expand_vars.h\n'}
+[8.631311] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/hopscotch.h\n'}
+[8.631537] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/rusage.h\n'}
+[8.631606] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/fibheap.h\n'}
+[8.631657] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/process.h\n'}
+[8.631732] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/strtod.h\n'}
+[8.631990] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads.h\n'}
+[8.632187] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/endian.h\n'}
+[8.632297] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/environ.h\n'}
+[8.632372] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types\n'}
+[8.632406] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types/posix.h\n'}
+[8.632440] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types/vxworks.h\n'}
+[8.632501] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types/windows.h\n'}
+[8.632563] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/time\n'}
+[8.632598] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/time/freertos.h\n'}
+[8.632834] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/circlist.h\n'}
+[8.633094] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/md5.h\n'}
+[8.633303] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/log.h\n'}
+[8.633364] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem.h\n'}
+[8.633603] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/avl.h\n'}
+[8.633698] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/netstat.h\n'}
+[8.633915] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/bswap.h\n'}
+[8.633997] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync.h\n'}
+[8.634084] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/random.h\n'}
+[8.634162] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics\n'}
+[8.634325] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/msvc.h\n'}
+[8.634417] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/arm.h\n'}
+[8.634518] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/sun.h\n'}
+[8.634612] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/gcc.h\n'}
+[8.634693] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/cdtors.h\n'}
+[8.634773] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem\n'}
+[8.634852] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem/posix.h\n'}
+[8.634931] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem/windows.h\n'}
+[8.635021] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets\n'}
+[8.635109] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets/posix.h\n'}
+[8.635178] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets/windows.h\n'}
+[8.635324] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/string.h\n'}
+[8.635403] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include\n'}
+[8.635463] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[8.635534] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/version.h\n'}
+[8.635704] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/features.h\n'}
+[8.635788] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/config.h\n'}
+[8.636018] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl\n'}
+[8.636084] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/expression.h\n'}
+[8.636119] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/visit.h\n'}
+[8.636151] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/retcode.h\n'}
+[8.636182] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/stream.h\n'}
+[8.636284] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/file.h\n'}
+[8.636351] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/symbol.h\n'}
+[8.636384] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/processor.h\n'}
+[8.636419] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/print.h\n'}
+[8.636450] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/tree.h\n'}
+[8.636490] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/scope.h\n'}
+[8.636519] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/string.h\n'}
+[8.636549] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl\n'}
+[8.636578] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/version.h\n'}
+[8.636607] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/misc.h\n'}
+[8.636646] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/attributes.h\n'}
+[8.636676] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/export.h\n'}
+[8.636819] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/endian.h\n'}
+[8.636899] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/idl/md5.h\n'}
+[8.637045] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so.0.10.5\n'}
+[8.637124] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so.0\n'}
+[8.637369] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so.0.10.5" to "$ORIGIN/../lib"\n'}
+[8.637594] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so\n'}
+[8.637685] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include\n'}
+[8.637751] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[8.637840] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security\n'}
+[8.637903] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_cryptography.h\n'}
+[8.637977] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_err.h\n'}
+[8.638069] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_defs.h\n'}
+[8.638147] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_access_control.h\n'}
+[8.638240] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_types.h\n'}
+[8.638540] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_authentication.h\n'}
+[8.638627] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api.h\n'}
+[8.638926] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core/\n'}
+[8.639008] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_utils.h\n'}
+[8.639070] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_serialize.h\n'}
+[8.639104] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_types.h\n'}
+[8.639136] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_plugins.h\n'}
+[8.639196] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_fsm.h\n'}
+[8.639421] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//shared_secret.h\n'}
+[8.639490] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_timed_cb.h\n'}
+[8.639526] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libdds_security_ac.so\n'}
+[8.640109] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libdds_security_ac.so" to "$ORIGIN/../lib"\n'}
+[8.640179] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libdds_security_auth.so\n'}
+[8.640793] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libdds_security_auth.so" to "$ORIGIN/../lib"\n'}
+[8.640866] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libdds_security_crypto.so\n'}
+[8.641524] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libdds_security_crypto.so" to "$ORIGIN/../lib"\n'}
+[8.641839] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include\n'}
+[8.641993] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[8.642043] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi\n'}
+[8.642090] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_vnet.h\n'}
+[8.642143] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typelib.h\n'}
+[8.642654] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_rtps.h\n'}
+[8.642751] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_sertopic.h\n'}
+[8.643175] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_transmit.h\n'}
+[8.643491] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_keyhash.h\n'}
+[8.643539] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_config_impl.h\n'}
+[8.643791] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_vendor.h\n'}
+[8.644050] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_sockwaitset.h\n'}
+[8.644101] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_udp.h\n'}
+[8.644135] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_qosmatch.h\n'}
+[8.644194] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_builtin_topic_if.h\n'}
+[8.644449] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_config.h\n'}
+[8.644509] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_handshake.h\n'}
+[8.644562] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_xevent.h\n'}
+[8.644616] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_time.h\n'}
+[8.644651] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_init.h\n'}
+[8.644979] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typelookup.h\n'}
+[8.645080] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_entity.h\n'}
+[8.645160] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_entity_index.h\n'}
+[8.645377] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_bswap.h\n'}
+[8.645735] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_list_genptr.h\n'}
+[8.645822] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_ssl.h\n'}
+[8.645856] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_xmsg.h\n'}
+[8.646063] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_pmd.h\n'}
+[8.646112] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_whc.h\n'}
+[8.646146] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_proxy_endpoint.h\n'}
+[8.646178] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_omg.h\n'}
+[8.646235] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typewrap.h\n'}
+[8.646275] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_tran.h\n'}
+[8.646329] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_tcp.h\n'}
+[8.646497] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xqos.h\n'}
+[8.646565] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_pcap.h\n'}
+[8.646827] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_proxy_participant.h\n'}
+[8.646900] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_freelist.h\n'}
+[8.646944] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_radmin.h\n'}
+[8.646984] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_debmon.h\n'}
+[8.647023] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typeinfo.idl\n'}
+[8.647062] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_lifespan.h\n'}
+[8.647121] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_iid.h\n'}
+[8.647163] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_addrset.h\n'}
+[8.647203] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_list_tmpl.h\n'}
+[8.647299] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_plist.h\n'}
+[8.647614] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_protocol.h\n'}
+[8.647909] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata.h\n'}
+[8.647955] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_hbcontrol.h\n'}
+[8.647988] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typeinfo.h\n'}
+[8.648021] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_ipaddr.h\n'}
+[8.648056] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata_plist.h\n'}
+[8.648088] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_inverse_uint32_set.h\n'}
+[8.648118] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_bitset.h\n'}
+[8.648152] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_topic.h\n'}
+[8.648182] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_cdrstream.h\n'}
+[8.648222] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_log.h\n'}
+[8.648256] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typemap.idl\n'}
+[8.648287] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_thread.h\n'}
+[8.648386] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_deliver_locally.h\n'}
+[8.648429] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_locator.h\n'}
+[8.648463] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_misc.h\n'}
+[8.648495] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_deadline.h\n'}
+[8.648526] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_participant.h\n'}
+[8.648557] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/sysdeps.h\n'}
+[8.648588] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_cfgelems.h\n'}
+[8.648625] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_feature_check.h\n'}
+[8.648656] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_threadmon.h\n'}
+[8.648687] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_gc.h\n'}
+[8.648717] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_wraddrset.h\n'}
+[8.648749] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_domaingv.h\n'}
+[8.648780] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typelookup.h\n'}
+[8.648811] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_receive.h\n'}
+[8.649046] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_impl.h\n'}
+[8.649294] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_exchange.h\n'}
+[8.649380] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_rhc.h\n'}
+[8.649446] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_shm_transport.h\n'}
+[8.649515] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typemap.h\n'}
+[8.649586] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_msg.h\n'}
+[8.649657] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_mcgroup.h\n'}
+[8.649840] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_entity_match.h\n'}
+[8.649906] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_acknack.h\n'}
+[8.649943] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_portmapping.h\n'}
+[8.650043] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata_pserop.h\n'}
+[8.650142] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_endpoint.h\n'}
+[8.650232] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_lat_estim.h\n'}
+[8.650272] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata_default.h\n'}
+[8.650309] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_lease.h\n'}
+[8.650661] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_ddsi_discovery.h\n'}
+[8.650746] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_guid.h\n'}
+[8.650838] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_tkmap.h\n'}
+[8.650984] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typebuilder.h\n'}
+[8.651113] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_ownip.h\n'}
+[8.651155] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_statistics.h\n'}
+[8.651244] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_util.h\n'}
+[8.651314] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_cfgunits.h\n'}
+[8.651420] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typelookup.idl\n'}
+[8.651625] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_unused.h\n'}
+[8.651692] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_plist_generic.h\n'}
+[8.651730] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_sertype.h\n'}
+[8.651790] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_raweth.h\n'}
+[8.651863] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include\n'}
+[8.651921] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/ddsc\n'}
+[8.652086] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/ddsc/dds.h\n'}
+[8.652119] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[8.652151] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/dds.h\n'}
+[8.652181] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc\n'}
+[8.652218] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_error.h\n'}
+[8.652254] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_data_allocator.h\n'}
+[8.652283] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_loan_api.h\n'}
+[8.652312] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_opcodes.h\n'}
+[8.652345] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_statistics.h\n'}
+[8.652375] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_impl.h\n'}
+[8.652404] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_alloc.h\n'}
+[8.652433] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_qosdefs.h\n'}
+[8.652462] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_rhc.h\n'}
+[8.652491] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_qos.h\n'}
+[8.652520] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_internal_api.h\n'}
+[8.652549] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_listener.h\n'}
+[8.652579] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_basic_types.h\n'}
+[8.652608] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_status.h\n'}
+[8.652637] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include\n'}
+[8.652669] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[8.652698] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/include/dds/export.h\n'}
+[8.652727] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libddsc.so.0.10.5\n'}
+[8.657329] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libddsc.so.0\n'}
+[8.657541] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libddsc.so.0.10.5" to "$ORIGIN/../lib"\n'}
+[8.657608] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/lib/libddsc.so\n'}
+[8.657804] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/CONTRIBUTING.md\n'}
+[8.658068] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/CYCLONEDDS_QUALITY_DECLARATION.md\n'}
+[8.658170] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/LICENSE\n'}
+[8.658397] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/NOTICE.md\n'}
+[8.658441] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/README.md\n'}
+[8.658474] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/CHANGELOG.rst\n'}
+[8.659505] (cyclonedds) CommandEnded: {'returncode': 0}
+[8.676195] (cyclonedds) JobEnded: {'identifier': 'cyclonedds', 'rc': 0}
+[8.677270] (-) EventReactorShutdown: {}

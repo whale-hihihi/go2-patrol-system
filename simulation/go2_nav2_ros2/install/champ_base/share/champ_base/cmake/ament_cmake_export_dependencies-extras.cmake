@@ -1,0 +1,1 @@
+/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_base/ament_cmake_export_dependencies/ament_cmake_export_dependencies-extras.cmake

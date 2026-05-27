@@ -1,0 +1,1 @@
+Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ_msgs -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs

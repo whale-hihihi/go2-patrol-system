@@ -1,0 +1,1 @@
+/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/go2_description/ament_cmake_core/go2_descriptionConfig-version.cmake

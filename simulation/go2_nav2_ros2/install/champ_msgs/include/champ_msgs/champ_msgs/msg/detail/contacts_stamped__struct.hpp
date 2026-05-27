@@ -1,0 +1,1 @@
+/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs/rosidl_generator_cpp/champ_msgs/msg/detail/contacts_stamped__struct.hpp

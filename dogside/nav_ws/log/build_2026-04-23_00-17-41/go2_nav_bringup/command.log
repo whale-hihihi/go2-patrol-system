@@ -1,0 +1,4 @@
+Invoking command in '/home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup -- -j8 -l8
+Invoked command in '/home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup -- -j8 -l8
+Invoking command in '/home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup
+Invoked command in '/home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/build/go2_nav_bringup

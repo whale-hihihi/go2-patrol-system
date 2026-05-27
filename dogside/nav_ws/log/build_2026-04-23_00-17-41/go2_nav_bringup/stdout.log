@@ -1,0 +1,25 @@
+-- Install configuration: ""
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//launch
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//launch/navigation.launch.py
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//launch/mapping.launch.py
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//config
+-- Installing: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//config/mapping.rviz
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//config/pointcloud_to_laserscan.yaml
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//config/nav2_params.yaml
+-- Installing: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//config/navigation.rviz
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup//config/slam_toolbox_params.yaml
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/ament_index/resource_index/package_run_dependencies/go2_nav_bringup
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/ament_index/resource_index/parent_prefix_path/go2_nav_bringup
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/environment/ament_prefix_path.sh
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/environment/path.sh
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/environment/path.dsv
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/local_setup.bash
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/local_setup.sh
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/local_setup.zsh
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/local_setup.dsv
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/package.dsv
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/ament_index/resource_index/packages/go2_nav_bringup
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/cmake/go2_nav_bringupConfig.cmake
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/cmake/go2_nav_bringupConfig-version.cmake
+-- Up-to-date: /home/whale/sofeware/go2-patrol-system/dogside/nav_ws/install/go2_nav_bringup/share/go2_nav_bringup/package.xml

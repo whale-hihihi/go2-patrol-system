@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ROS 2
+dogside/ros2_ws/build/
+dogside/ros2_ws/install/
+dogside/ros2_ws/log/
+simulation/*/build/
+simulation/*/install/
+simulation/*/log/
+
+# Large model files (download separately)
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.bin
+!/requirements*.txt
+
+# Compiled binaries
+*.so
+*.so.*
+*.a
+*.o
+*.dylib
+*.dll
+
+# Large simulation assets
+*.gif
+*.psd
+*.tif
+*.pgm
+*.ply
+simulation/*/img/
+
+# Large datasets
+dogside/face_body_features/data/
+dogside/多模态/
+
+# Docker
+docker/mysql/data/
+docker/mongodb/data/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

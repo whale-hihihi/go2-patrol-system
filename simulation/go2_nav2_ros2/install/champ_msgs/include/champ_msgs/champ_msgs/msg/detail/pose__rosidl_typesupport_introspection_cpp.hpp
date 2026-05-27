@@ -1,0 +1,1 @@
+/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_msgs/rosidl_typesupport_introspection_cpp/champ_msgs/msg/detail/pose__rosidl_typesupport_introspection_cpp.hpp

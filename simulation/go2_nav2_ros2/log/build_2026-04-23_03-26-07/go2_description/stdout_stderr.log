@@ -1,0 +1,442 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+-- Found xacro: 2.1.1 (/opt/ros/humble/share/xacro/cmake)
+-- Found trajectory_msgs: 4.9.1 (/opt/ros/humble/share/trajectory_msgs/cmake)
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.c':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.cc':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.cpp':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.cxx':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.h':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.hh':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.hpp':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_cppcheck/cmake/ament_cmake_cppcheck_lint_hook.cmake:17 (file):
+  Cyclic recursion detected while globbing for '*.hxx':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/include>
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_flake8/cmake/ament_cmake_flake8_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.py':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_lint_cmake/cmake/ament_cmake_lint_cmake_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for 'CMakeLists.txt':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_lint_cmake/cmake/ament_cmake_lint_cmake_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.cmake':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Added test 'lint_cmake' to check CMake code style
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_pep257/cmake/ament_cmake_pep257_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.py':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.c':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.cc':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.cpp':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.cxx':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.h':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.hh':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.hpp':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_uncrustify/cmake/ament_cmake_uncrustify_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.hxx':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+CMake Warning (dev) at /opt/ros/humble/share/ament_cmake_xmllint/cmake/ament_cmake_xmllint_lint_hook.cmake:15 (file):
+  Cyclic recursion detected while globbing for '*.xml':
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description
+
+
+  
+  /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/go2_description/go2_description
+Call Stack (most recent call first):
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_package_hook.cmake:21 (ament_execute_extensions)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package.cmake:66 (ament_execute_extensions)
+  CMakeLists.txt:72 (ament_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/go2_description
+[ 50%] Building CXX object CMakeFiles/joint_publisher.dir/src/joint_publisher.cpp.o
+[100%] Linking CXX executable joint_publisher
+[100%] Built target joint_publisher
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/lib/go2_description/joint_publisher
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/__pycache__/display_go2.launch.cpython-310.pyc
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/display_go2.launch.py
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/empty_world.launch.py
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/go2_gazebo_launch.py
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/normal_launch.xml
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/robot_state_publisher.launch.py
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/launch/spawn_go2.launch.py
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/base.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/calf.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/calf.obj
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/calf_mirror.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/foot.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/hip.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/thigh.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/dae/thigh_mirror.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/rviz/urdf.rviz
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/urdf/go2_description.urdf
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/accessories.urdf.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/const.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/go2_leg.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/go2_robot.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/hokuyo_utm30lx.urdf.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/materials.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/xacro/properties.urdf.xacro
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/worlds/empty_world.world
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/worlds/my_world.world
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/calf.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/calf_mirror.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/foot.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/hip.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/hokuyo_utm_30lx.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/thigh.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/thigh_mirror.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/meshes/trunk.dae
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/config/go2_control.yaml
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/config/go2_ros_control.yaml
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/ament_index/resource_index/package_run_dependencies/go2_description
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/ament_index/resource_index/parent_prefix_path/go2_description
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/environment/path.sh
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/environment/path.dsv
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/local_setup.bash
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/local_setup.sh
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/local_setup.zsh
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/local_setup.dsv
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/package.dsv
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/ament_index/resource_index/packages/go2_description
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/cmake/go2_descriptionConfig.cmake
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/cmake/go2_descriptionConfig-version.cmake
+-- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/go2_description/share/go2_description/package.xml

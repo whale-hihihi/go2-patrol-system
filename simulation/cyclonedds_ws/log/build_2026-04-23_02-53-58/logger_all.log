@@ -1,0 +1,287 @@
+[0.105s] colcon DEBUG Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'unitree_api', 'unitree_go']
+[0.105s] colcon DEBUG Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['unitree_api', 'unitree_go'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x70697a248ac0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x70697a248430>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x70697a248430>>, mixin_verb=('build',))
+[0.219s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) check parameters
+[0.219s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) check parameters
+[0.219s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) check parameters
+[0.219s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) check parameters
+[0.219s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) discover
+[0.219s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) discover
+[0.219s] colcon.colcon_core.package_discovery INFO Crawling recursively for packages in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws'
+[0.219s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore'
+[0.219s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore_ament_install'
+[0.220s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_pkg']
+[0.220s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_pkg'
+[0.220s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_meta']
+[0.220s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_meta'
+[0.220s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ros']
+[0.220s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ros'
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['cmake', 'python']
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'cmake'
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python'
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['python_setup_py']
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python_setup_py'
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(build) by extension 'ignore'
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(build) ignored
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(install) by extension 'ignore'
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(install) ignored
+[0.246s] colcon.colcon_core.package_identification Level 1 _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(log) by extension 'ignore'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(log) ignored
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ignore'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ignore_ament_install'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['colcon_pkg']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'colcon_pkg'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['colcon_meta']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'colcon_meta'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['ros']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ros'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['cmake', 'python']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'cmake'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'python'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['python_setup_py']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'python_setup_py'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extension 'ignore'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extension 'ignore_ament_install'
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extensions ['colcon_pkg']
+[0.247s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extension 'colcon_pkg'
+[0.248s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extensions ['colcon_meta']
+[0.248s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extension 'colcon_meta'
+[0.248s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extensions ['ros']
+[0.248s] colcon.colcon_core.package_identification Level 1 _identify(src/cyclonedds) by extension 'ros'
+[0.251s] colcon.colcon_core.package_identification DEBUG Package 'src/cyclonedds' with type 'ros.cmake' and name 'cyclonedds'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'ignore'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'ignore_ament_install'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extensions ['colcon_pkg']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'colcon_pkg'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extensions ['colcon_meta']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'colcon_meta'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extensions ['ros']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'ros'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extensions ['cmake', 'python']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'cmake'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'python'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extensions ['python_setup_py']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds) by extension 'python_setup_py'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extension 'ignore'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extension 'ignore_ament_install'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extensions ['colcon_pkg']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extension 'colcon_pkg'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extensions ['colcon_meta']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extension 'colcon_meta'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extensions ['ros']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/rmw_cyclonedds/rmw_cyclonedds_cpp) by extension 'ros'
+[0.252s] colcon.colcon_core.package_identification DEBUG Package 'src/rmw_cyclonedds/rmw_cyclonedds_cpp' with type 'ros.ament_cmake' and name 'rmw_cyclonedds_cpp'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'ignore'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'ignore_ament_install'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extensions ['colcon_pkg']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'colcon_pkg'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extensions ['colcon_meta']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'colcon_meta'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extensions ['ros']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'ros'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extensions ['cmake', 'python']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'cmake'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'python'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extensions ['python_setup_py']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree) by extension 'python_setup_py'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extension 'ignore'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extension 'ignore_ament_install'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extensions ['colcon_pkg']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extension 'colcon_pkg'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extensions ['colcon_meta']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extension 'colcon_meta'
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extensions ['ros']
+[0.253s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_api) by extension 'ros'
+[0.254s] colcon.colcon_core.package_identification DEBUG Package 'src/unitree/unitree_api' with type 'ros.ament_cmake' and name 'unitree_api'
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extension 'ignore'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extension 'ignore_ament_install'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extensions ['colcon_pkg']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extension 'colcon_pkg'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extensions ['colcon_meta']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extension 'colcon_meta'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extensions ['ros']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_go) by extension 'ros'
+[0.255s] colcon.colcon_core.package_identification DEBUG Package 'src/unitree/unitree_go' with type 'ros.ament_cmake' and name 'unitree_go'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extension 'ignore'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extension 'ignore_ament_install'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extensions ['colcon_pkg']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extension 'colcon_pkg'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extensions ['colcon_meta']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extension 'colcon_meta'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extensions ['ros']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/unitree/unitree_hg) by extension 'ros'
+[0.256s] colcon.colcon_core.package_identification DEBUG Package 'src/unitree/unitree_hg' with type 'ros.ament_cmake' and name 'unitree_hg'
+[0.256s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) using defaults
+[0.256s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) discover
+[0.256s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) using defaults
+[0.256s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) discover
+[0.256s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) using defaults
+[0.266s] colcon.colcon_metadata.metadata.colcon_pkg INFO Updating descriptor of package 'src/cyclonedds' from colcon.pkg: {'cmake-args': ['-DBUILD_IDLC=AUTO']}
+[0.267s] colcon.colcon_core.package_selection INFO Skipping not selected package 'cyclonedds' in 'src/cyclonedds'
+[0.267s] colcon.colcon_core.package_selection INFO Skipping not selected package 'unitree_hg' in 'src/unitree/unitree_hg'
+[0.267s] colcon.colcon_core.package_selection INFO Skipping not selected package 'rmw_cyclonedds_cpp' in 'src/rmw_cyclonedds/rmw_cyclonedds_cpp'
+[0.268s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) check parameters
+[0.268s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) discover
+[0.269s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 2 installed packages in /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install
+[0.270s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 250 installed packages in /opt/ros/humble
+[0.271s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) using defaults
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'cmake_args' from command line to 'None'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'cmake_target' from command line to 'None'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'cmake_clean_cache' from command line to 'False'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'cmake_clean_first' from command line to 'False'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'cmake_force_configure' from command line to 'False'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'ament_cmake_args' from command line to 'None'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'catkin_cmake_args' from command line to 'None'
+[0.289s] colcon.colcon_core.verb Level 5 set package 'unitree_api' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.289s] colcon.colcon_core.verb DEBUG Building package 'unitree_api' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api', 'merge_install': False, 'path': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api', 'symlink_install': False, 'test_result_base': None}
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'cmake_args' from command line to 'None'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'cmake_target' from command line to 'None'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'cmake_clean_cache' from command line to 'False'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'cmake_clean_first' from command line to 'False'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'cmake_force_configure' from command line to 'False'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'ament_cmake_args' from command line to 'None'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'catkin_cmake_args' from command line to 'None'
+[0.290s] colcon.colcon_core.verb Level 5 set package 'unitree_go' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.290s] colcon.colcon_core.verb DEBUG Building package 'unitree_go' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go', 'merge_install': False, 'path': '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_go', 'symlink_install': False, 'test_result_base': None}
+[0.290s] colcon.colcon_core.executor INFO Executing jobs using 'parallel' executor
+[0.291s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete
+[0.291s] colcon.colcon_ros.task.ament_cmake.build INFO Building ROS package in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api' with build type 'ament_cmake'
+[0.291s] colcon.colcon_cmake.task.cmake.build INFO Building CMake package in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api'
+[0.293s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.293s] colcon.colcon_core.shell INFO Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.293s] colcon.colcon_core.shell DEBUG Skip shell extension 'dsv' for command environment
+[0.297s] colcon.colcon_ros.task.ament_cmake.build INFO Building ROS package in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_go' with build type 'ament_cmake'
+[0.297s] colcon.colcon_cmake.task.cmake.build INFO Building CMake package in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_go'
+[0.298s] colcon.colcon_core.shell INFO Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.298s] colcon.colcon_core.shell DEBUG Skip shell extension 'dsv' for command environment
+[0.303s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api
+[0.307s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_go -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go
+[1.705s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_api -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api
+[1.706s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api -- -j8 -l8
+[1.790s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/src/unitree/unitree_go -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go
+[1.790s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go -- -j8 -l8
+[7.077s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api -- -j8 -l8
+[7.098s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api
+[7.191s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(unitree_api)
+[7.193s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api' for CMake module files
+[7.194s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api' for CMake config files
+[7.194s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_api', 'cmake_prefix_path')
+[7.194s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/cmake_prefix_path.ps1'
+[7.196s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_api
+[7.197s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/cmake_prefix_path.dsv'
+[7.197s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/cmake_prefix_path.sh'
+[7.198s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib'
+[7.198s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_api', 'ld_library_path_lib')
+[7.199s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/ld_library_path_lib.ps1'
+[7.200s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/ld_library_path_lib.dsv'
+[7.200s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/ld_library_path_lib.sh'
+[7.200s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/bin'
+[7.200s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/pkgconfig/unitree_api.pc'
+[7.201s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/python3.10/site-packages'
+[7.201s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/bin'
+[7.201s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.ps1'
+[7.202s] colcon.colcon_core.shell INFO Creating package descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.dsv'
+[7.202s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.sh'
+[7.203s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.bash'
+[7.203s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.zsh'
+[7.203s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/colcon-core/packages/unitree_api)
+[7.204s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(unitree_api)
+[7.204s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api' for CMake module files
+[7.206s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api' for CMake config files
+[7.206s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_api', 'cmake_prefix_path')
+[7.207s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/cmake_prefix_path.ps1'
+[7.207s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/cmake_prefix_path.dsv'
+[7.208s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/cmake_prefix_path.sh'
+[7.209s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib'
+[7.209s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_api', 'ld_library_path_lib')
+[7.209s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/ld_library_path_lib.ps1'
+[7.210s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/ld_library_path_lib.dsv'
+[7.210s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/hook/ld_library_path_lib.sh'
+[7.211s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/bin'
+[7.211s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/pkgconfig/unitree_api.pc'
+[7.211s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/lib/python3.10/site-packages'
+[7.211s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/bin'
+[7.211s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.ps1'
+[7.212s] colcon.colcon_core.shell INFO Creating package descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.dsv'
+[7.212s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.sh'
+[7.213s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.bash'
+[7.213s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/unitree_api/package.zsh'
+[7.213s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_api/share/colcon-core/packages/unitree_api)
+[12.437s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go -- -j8 -l8
+[12.439s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go
+[12.563s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(unitree_go)
+[12.563s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go' for CMake module files
+[12.563s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/build/unitree_go
+[12.564s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go' for CMake config files
+[12.564s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_go', 'cmake_prefix_path')
+[12.565s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/cmake_prefix_path.ps1'
+[12.565s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/cmake_prefix_path.dsv'
+[12.565s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/cmake_prefix_path.sh'
+[12.566s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/lib'
+[12.566s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_go', 'ld_library_path_lib')
+[12.566s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/ld_library_path_lib.ps1'
+[12.566s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/ld_library_path_lib.dsv'
+[12.566s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/ld_library_path_lib.sh'
+[12.567s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/bin'
+[12.567s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/lib/pkgconfig/unitree_go.pc'
+[12.567s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/lib/python3.10/site-packages'
+[12.567s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/bin'
+[12.567s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.ps1'
+[12.568s] colcon.colcon_core.shell INFO Creating package descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.dsv'
+[12.569s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.sh'
+[12.569s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.bash'
+[12.569s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.zsh'
+[12.570s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/colcon-core/packages/unitree_go)
+[12.570s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(unitree_go)
+[12.570s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go' for CMake module files
+[12.571s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go' for CMake config files
+[12.571s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_go', 'cmake_prefix_path')
+[12.571s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/cmake_prefix_path.ps1'
+[12.572s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/cmake_prefix_path.dsv'
+[12.572s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/cmake_prefix_path.sh'
+[12.572s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/lib'
+[12.572s] colcon.colcon_core.shell Level 1 create_environment_hook('unitree_go', 'ld_library_path_lib')
+[12.573s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/ld_library_path_lib.ps1'
+[12.573s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/ld_library_path_lib.dsv'
+[12.573s] colcon.colcon_core.shell INFO Creating environment hook '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/hook/ld_library_path_lib.sh'
+[12.573s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/bin'
+[12.574s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/lib/pkgconfig/unitree_go.pc'
+[12.574s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/lib/python3.10/site-packages'
+[12.574s] colcon.colcon_core.environment Level 1 checking '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/bin'
+[12.574s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.ps1'
+[12.575s] colcon.colcon_core.shell INFO Creating package descriptor '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.dsv'
+[12.575s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.sh'
+[12.575s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.bash'
+[12.576s] colcon.colcon_core.shell INFO Creating package script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/unitree_go/package.zsh'
+[12.576s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/unitree_go/share/colcon-core/packages/unitree_go)
+[12.576s] colcon.colcon_parallel_executor.executor.parallel DEBUG closing loop
+[12.577s] colcon.colcon_parallel_executor.executor.parallel DEBUG loop closed
+[12.577s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete finished with '0'
+[12.577s] colcon.colcon_core.event_reactor DEBUG joining thread
+[12.580s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.580s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.580s] colcon.colcon_notification.desktop_notification INFO Sending desktop notification using 'notify2'
+[12.590s] colcon.colcon_core.event_reactor DEBUG joined thread
+[12.591s] colcon.colcon_core.shell INFO Creating prefix script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/local_setup.ps1'
+[12.592s] colcon.colcon_core.shell INFO Creating prefix util module '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/_local_setup_util_ps1.py'
+[12.592s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/setup.ps1'
+[12.593s] colcon.colcon_core.shell INFO Creating prefix script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/local_setup.sh'
+[12.594s] colcon.colcon_core.shell INFO Creating prefix util module '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/_local_setup_util_sh.py'
+[12.594s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/setup.sh'
+[12.595s] colcon.colcon_core.shell INFO Creating prefix script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/local_setup.bash'
+[12.596s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/setup.bash'
+[12.596s] colcon.colcon_core.shell INFO Creating prefix script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/local_setup.zsh'
+[12.597s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/whale/sofeware/go2-patrol-system/simulation/cyclonedds_ws/install/setup.zsh'

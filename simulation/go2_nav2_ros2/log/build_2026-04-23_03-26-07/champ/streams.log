@@ -1,0 +1,77 @@
+[0.026s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ
+[0.086s] -- The C compiler identification is GNU 11.4.0
+[0.134s] -- The CXX compiler identification is GNU 11.4.0
+[0.140s] -- Detecting C compiler ABI info
+[0.221s] -- Detecting C compiler ABI info - done
+[0.234s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.235s] -- Detecting C compile features
+[0.236s] -- Detecting C compile features - done
+[0.236s] -- Detecting CXX compiler ABI info
+[0.325s] -- Detecting CXX compiler ABI info - done
+[0.335s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.335s] -- Detecting CXX compile features
+[0.336s] -- Detecting CXX compile features - done
+[0.338s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.462s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.516s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.531s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.568s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.571s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.576s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.584s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.597s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.622s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.624s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.708s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.729s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.762s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.766s] -- Looking for pthread.h
+[0.846s] -- Looking for pthread.h - found
+[0.846s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.902s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.903s] -- Found Threads: TRUE  
+[0.936s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.001s] -- Configuring done
+[1.005s] -- Generating done
+[1.007s] -- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ
+[1.014s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ
+[1.015s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ -- -j8 -l8
+[1.049s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ -- -j8 -l8
+[1.050s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ
+[1.056s] -- Install configuration: "Release"
+[1.057s] -- Execute custom install script
+[1.057s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/LICENSE
+[1.065s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/README.md
+[1.073s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/bla/basic_linear_algebra.h
+[1.080s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/bla/memory_delegate.h
+[1.087s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/body_controller/body_controller.h
+[1.095s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/geometry/geometry.h
+[1.103s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/kinematics/kinematics.h
+[1.110s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/leg_controller/leg_controller.h
+[1.118s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/leg_controller/phase_generator.h
+[1.125s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/leg_controller/trajectory_planner.h
+[1.133s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/macros/macros.h
+[1.140s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/odometry/odometry.h
+[1.148s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/quadruped_base/quadruped_base.h
+[1.156s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/quadruped_base/quadruped_components.h
+[1.164s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/quadruped_base/quadruped_joint.h
+[1.173s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/quadruped_base/quadruped_leg.h
+[1.181s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/utils/urdf_loader.h
+[1.188s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/include/champ/utils/xmlrpc_helpers.h
+[1.201s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/ament_index/resource_index/package_run_dependencies/champ
+[1.209s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/ament_index/resource_index/parent_prefix_path/champ
+[1.218s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/environment/ament_prefix_path.sh
+[1.227s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/environment/ament_prefix_path.dsv
+[1.234s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/environment/path.sh
+[1.338s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/environment/path.dsv
+[1.355s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/local_setup.bash
+[1.365s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/local_setup.sh
+[1.373s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/local_setup.zsh
+[1.387s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/local_setup.dsv
+[1.401s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/package.dsv
+[1.415s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/ament_index/resource_index/packages/champ
+[1.429s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.455s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/cmake/champConfig.cmake
+[1.463s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/cmake/champConfig-version.cmake
+[1.475s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/package.xml
+[1.489s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ

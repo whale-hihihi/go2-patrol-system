@@ -1,0 +1,150 @@
+[0.041s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo': AMENT_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:/opt/ros/humble LD_LIBRARY_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ_gazebo -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo
+[0.214s] -- The C compiler identification is GNU 11.4.0
+[0.388s] -- The CXX compiler identification is GNU 11.4.0
+[0.408s] -- Detecting C compiler ABI info
+[0.661s] -- Detecting C compiler ABI info - done
+[0.681s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.682s] -- Detecting C compile features
+[0.684s] -- Detecting C compile features - done
+[0.691s] -- Detecting CXX compiler ABI info
+[0.982s] -- Detecting CXX compiler ABI info - done
+[1.005s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.008s] -- Detecting CXX compile features
+[1.008s] -- Detecting CXX compile features - done
+[1.013s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.426s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.614s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.679s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.777s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.783s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.798s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.821s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.858s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.953s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.957s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.246s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.326s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.438s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.454s] -- Looking for pthread.h
+[2.802s] -- Looking for pthread.h - found
+[2.802s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.079s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.083s] -- Found Threads: TRUE  
+[3.213s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[3.291s] -- Found champ: 0.1.0 (/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ/share/champ/cmake)
+[3.294s] -- Found champ_msgs: 0.1.0 (/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/share/champ_msgs/cmake)
+[3.375s] -- Found gazebo_ros2_control: 0.4.10 (/opt/ros/humble/share/gazebo_ros2_control/cmake)
+[3.878s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.882s] -- Checking for module 'bullet>=2.82'
+[3.930s] --   Found bullet, version 3.05
+[4.344s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[4.558s] -- Found assimp: /usr/include (found version "5.2.0") 
+[4.594s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[4.661s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[4.713s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[4.721s] -- Looking for ignition-math6 -- found version 6.15.1
+[4.736s] -- Searching for dependencies of ignition-math6
+[4.739s] -- Looking for OGRE...
+[4.740s] -- OGRE_PREFIX_WATCH changed.
+[4.759s] -- Checking for module 'OGRE'
+[4.807s] --   Found OGRE, version 1.9.0
+[4.946s] -- Found Ogre Ghadamon (1.9.0)
+[4.972s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[4.994s] -- Looking for OGRE_Paging...
+[5.009s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[5.009s] -- Looking for OGRE_Terrain...
+[5.022s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[5.023s] -- Looking for OGRE_Property...
+[5.035s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[5.035s] -- Looking for OGRE_RTShaderSystem...
+[5.048s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[5.048s] -- Looking for OGRE_Volume...
+[5.064s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[5.064s] -- Looking for OGRE_Overlay...
+[5.080s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[5.522s] -- Looking for ignition-math6 -- found version 6.15.1
+[5.529s] -- Looking for ignition-transport8 -- found version 8.2.1
+[5.533s] -- Searching for dependencies of ignition-transport8
+[5.575s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[5.589s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[5.603s] -- Checking for module 'libzmq >= 4'
+[5.655s] --   Found libzmq , version 4.3.4
+[5.804s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[5.820s] -- Checking for module 'uuid'
+[5.866s] --   Found uuid, version 2.37.2
+[6.024s] -- Found UUID: TRUE  
+[6.028s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[6.029s] -- Searching for dependencies of ignition-msgs5
+[6.079s] -- Looking for ignition-math6 -- found version 6.15.1
+[6.102s] -- Checking for module 'tinyxml2'
+[6.155s] --   Found tinyxml2, version 9.0.0
+[6.311s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[6.316s] -- Looking for ignition-common3 -- found version 3.14.0
+[6.317s] -- Searching for dependencies of ignition-common3
+[6.317s] -- Looking for dlfcn.h - found
+[6.321s] -- Looking for libdl - found
+[6.322s] -- Found DL: TRUE  
+[6.362s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[6.364s] -- Searching for <ignition-common3> component [graphics]
+[6.370s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[6.372s] -- Searching for dependencies of ignition-common3-graphics
+[6.373s] -- Looking for ignition-math6 -- found version 6.15.1
+[6.381s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[6.382s] -- Searching for dependencies of ignition-fuel_tools4
+[6.677s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[6.713s] -- Checking for module 'jsoncpp'
+[6.769s] --   Found jsoncpp, version 1.9.5
+[6.922s] -- Found JSONCPP: TRUE  
+[6.947s] -- Checking for module 'libzip'
+[6.992s] --   Found libzip, version 1.7.3
+[7.127s] -- Found ZIP: TRUE  
+[7.128s] -- Looking for ignition-common3 -- found version 3.14.0
+[7.129s] -- Looking for ignition-math6 -- found version 6.15.1
+[7.129s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[7.137s] -- Gazebo version: 11.10
+[7.138s] -- Checking for module 'tbb'
+[7.191s] --   Found tbb, version 2021.5.0
+[7.758s] -- Configuring done
+[7.901s] -- Generating done
+[7.919s] -- Build files have been written to: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo
+[7.966s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo' returned '0': AMENT_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:/opt/ros/humble LD_LIBRARY_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/champ/champ_gazebo -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo
+[7.968s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo': AMENT_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:/opt/ros/humble LD_LIBRARY_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo -- -j8 -l8
+[8.164s] [ 50%] Building CXX object CMakeFiles/contact_sensor.dir/src/contact_sensor.cpp.o
+[85.432s] [100%] Linking CXX executable contact_sensor
+[89.733s] [100%] Built target contact_sensor
+[89.762s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo' returned '0': AMENT_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:/opt/ros/humble LD_LIBRARY_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo -- -j8 -l8
+[89.770s] Invoking command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo': AMENT_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:/opt/ros/humble LD_LIBRARY_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo
+[89.793s] -- Install configuration: "Release"
+[89.796s] -- Execute custom install script
+[89.797s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/bin/imu_sensor.py
+[89.822s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/bin/odometry_tf.py
+[89.852s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/bin/odometry.py
+[89.880s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/lib/champ_gazebo/contact_sensor
+[89.905s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/launch/gazebo.launch
+[89.940s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/launch/gazebo.launch.py
+[89.967s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/launch/spawn_robot.launch
+[90.007s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/launch/spawn_world.launch
+[90.041s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/config/gazebo.yaml
+[90.073s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/worlds/default.world
+[90.109s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/worlds/no_roof_small_warehouse.world
+[90.147s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/worlds/outdoor.world
+[90.173s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/worlds/playground.world
+[90.202s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/worlds/small_warehouse.world
+[90.230s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/ament_index/resource_index/package_run_dependencies/champ_gazebo
+[90.261s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/ament_index/resource_index/parent_prefix_path/champ_gazebo
+[90.298s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/environment/ament_prefix_path.sh
+[90.334s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/environment/ament_prefix_path.dsv
+[90.368s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/environment/path.sh
+[90.402s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/environment/path.dsv
+[90.436s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/local_setup.bash
+[90.460s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/local_setup.sh
+[90.489s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/local_setup.zsh
+[90.524s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/local_setup.dsv
+[90.554s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/package.dsv
+[90.586s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/ament_index/resource_index/packages/champ_gazebo
+[90.613s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/cmake/ament_cmake_export_include_directories-extras.cmake
+[90.641s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/cmake/ament_cmake_export_dependencies-extras.cmake
+[90.679s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/cmake/champ_gazeboConfig.cmake
+[90.720s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/cmake/champ_gazeboConfig-version.cmake
+[90.759s] -- Symlinking: /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_gazebo/share/champ_gazebo/package.xml
+[90.801s] Invoked command in '/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo' returned '0': AMENT_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs:/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ:/opt/ros/humble LD_LIBRARY_PATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/install/champ_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/whale/sofeware/go2-patrol-system/simulation/go2_nav2_ros2/build/champ_gazebo
